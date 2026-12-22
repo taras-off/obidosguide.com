@@ -7,7 +7,7 @@ h1: "Óbidos Tours: Guided, Day Trip or Self-Guided?"
 
 # Óbidos Tours: Guided, Day Trip or Self-Guided?
 
-**Quick answer:** There are three kinds of Óbidos tour. A coach day trip from Lisbon is the easy way to see several places, but you get about an hour in Óbidos. A local walking guide gives you live answers for about two hours. A self-guided audio tour costs €9.99, starts when you like and lets you stay as long as you want. If Óbidos is your main reason for the trip, come by bus and go self-guided or take a local guide.
+**Quick answer:** There are three kinds of Óbidos tour. A coach day trip from Lisbon is the easy way to see several places, but you get about an hour in Óbidos. On a walk of about two hours, a local guide can answer your questions. A self-guided audio tour costs €9.99, starts when you like and lets you stay as long as you want. If Óbidos is your main reason for the trip, come by bus and go self-guided or take a local guide.
 
 We make audio guides, so read this page with that in mind. We have written it as we would explain it to a friend, including when a day trip or a local guide fits you better.
 
@@ -20,7 +20,7 @@ If you already know you want to walk alone, here is ours: the [self-guided audio
 | | Day trip from Lisbon | Local walking guide | TouringBee audio guide |
 |---|---|---|---|
 | **Time in Óbidos** | About 1 hour | About 2 hours | As long as you like |
-| **Price** | About €30–40 per person | About €25–35 per person | €9.99 |
+| **Price** | About €30–40 per person | About €25–35 per person | €9.99 per phone |
 | **Transport** | Included | Not included | Not included; bus €9.45 each way |
 | **Start** | Fixed, early morning | Fixed or by request | Any time |
 | **Questions** | Yes, if the group is small | Yes | No |
@@ -28,7 +28,7 @@ If you already know you want to walk alone, here is ours: the [self-guided audio
 | **Early or evening visit** | No | Rarely | Yes |
 | **Languages** | Often several at once | Usually English, Portuguese, Spanish | EN, ES, DE, IT |
 
-*Tour prices seen in December 2026. They change with the season.*
+*Tour prices are examples from offers we saw in December 2026, not fixed rates. They change with the season.*
 
 ---
 
@@ -36,11 +36,11 @@ If you already know you want to walk alone, here is ours: the [self-guided audio
 
 You have one free day, no car, and you want to see Fátima and the waves at Nazaré as well. By public transport that is practically impossible in a day. A minibus does it.
 
-Just be clear about the price in time. With four stops, Óbidos is a photo, a ginja and a quick look at the main street, often at the busiest hour.
+Check how much time the tour gives you in Óbidos. With four stops, Óbidos is a photo, a ginja and a quick look at the main street, often at the busiest hour.
 
-Before you book, check **how long you stay in Óbidos** (some list it by the minute), **how many languages** the guide will repeat everything in, and **where the tour stops for lunch**.
+Before you book, check **how long you stay in Óbidos** (some list it by the minute), **which languages** the guide uses at the same time, and **where the tour stops for lunch**.
 
-You can compare current [day trips that include Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) and filter by group size.
+You can compare current [day trips that include Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) and filter by group size. Check the departure city too: some start in Porto.
 
 ---
 
@@ -56,11 +56,13 @@ Some local guides also offer tip-based walks. A family who joined one came away 
 
 ## When self-guided is the right choice
 
-- **You want 9:00 or 19:00.** Those are the best hours in Óbidos, and hardly any tours run then.
+- **You'd like to start at 9:00 or 19:00.** Those are the best hours in Óbidos, and hardly any tours run then.
 - **You don't want to stand in a group** on a narrow, busy street.
-- **You want breaks.** Lunch, a bookshop, half an hour on the wall. The story waits.
+- **You like breaks.** Lunch, a bookshop, half an hour on the wall. The story waits.
 - **You are staying the night.** You can do half in the evening and half in the morning.
 - **You are driving** and can't promise anyone an arrival time.
+
+You can also walk Óbidos with no guide at all. It costs nothing, the town is easy to follow, and our pages on [what to see](/things-to-see-in-obidos/) and [how to plan the visit](/how-to-visit-obidos/) cover the practical side. What you miss are the stories: signs are few.
 
 ---
 
@@ -76,6 +78,7 @@ For two adults travelling from Lisbon:
 
 | | Transport | Tour | Total |
 |---|---|---|---|
+| **Bus only, no guide** | €37.80 | – | €37.80 |
 | **Bus + audio guide on one phone** | €37.80 | €9.99 | about €48 |
 | **Bus + shared local walk** | €37.80 | about €50–70 | about €88–108 |
 | **Coach day trip** | included | about €60–80 | about €60–80 |

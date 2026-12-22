@@ -7,11 +7,11 @@ h1: "Óbidos con audioguida: il borgo murato al tuo ritmo"
 
 # Óbidos con audioguida: il borgo murato al tuo ritmo
 
-**In breve:** la nostra passeggiata a Óbidos è un’audioguida in italiano nell’app TouringBee. Ha 25 tappe, dall’acquedotto e da Porta da Vila fino al castello, una mappa GPS offline e circa un’ora di storie. A piedi ci vuole un’ora e mezza, di più con musei e pranzo. Costa 9,99 € con un anno di accesso. Il percorso è gratis, quindi non ti serve un biglietto.
+**In breve:** la nostra passeggiata a Óbidos è un’audioguida in italiano nell’app TouringBee. Ha 25 tappe, dall’acquedotto e da Porta da Vila fino al castello, una mappa GPS offline e circa un’ora di storie. A piedi ci vuole un’ora e mezza, di più con musei e pranzo. Costa 9,99 € con un anno di accesso. Le strade sono gratis. Solo durante gli eventi nell’area del castello le ultime tappe si trovano in una zona a pagamento.
 
-Óbidos si attraversa in un quarto d’ora. Ecco perché sfuggono tante cose. La porta piega due volte per un motivo. Su una colonna è scolpita una rete da pesca, a dieci chilometri dal mare. Accanto al castello c’era un convento di «dame murate». Puoi passare davanti a tutte e tre senza sospettare nulla.
+Óbidos si attraversa in un quarto d’ora. Ecco perché sfuggono tante cose. Il passaggio sotto la porta fa due svolte per un motivo. Su una colonna è scolpita una rete da pesca, a dieci chilometri dal mare. Accanto al castello c’era un convento di «dame murate». Puoi passare davanti a questi tre dettagli senza notarli.
 
-A questo serve la [passeggiata con audioguida a Óbidos](#audio). Segui la mappa, ti fermi dove si nasconde qualcosa e fai partire la storia. Se a metà strada vuoi un caffè, la guida ti aspetta.
+A questo serve la [passeggiata con audioguida a Óbidos](#audio). Segui la mappa, ti fermi alle tappe segnate e fai partire la storia. Se a metà strada vuoi un caffè, la guida ti aspetta.
 
 ---
 
@@ -21,13 +21,13 @@ A questo serve la [passeggiata con audioguida a Óbidos](#audio). Segui la mappa
 |---|---|
 | **Formato** | Audioguida nell’app TouringBee, iOS e Android |
 | **Tappe** | 25 |
-| **Partenza** | L’acquedotto accanto a Porta da Vila |
-| **Arrivo** | L’area del Mercato Medievale, vicino al castello |
+| **Partenza** | Porta da Vila. La prima storia è sull’acquedotto lì accanto |
+| **Arrivo** | La zona del castello |
 | **Audio** | Circa 1 ora |
-| **Cammino** | Circa 1 ora e mezza; 3 ore con interni e pranzo |
+| **Cammino** | Circa un’ora e mezza. Con le visite al chiuso e il pranzo, circa tre ore |
 | **Mappa** | GPS, offline, con il percorso |
 | **Lingue** | Italiano, inglese, spagnolo, tedesco |
-| **Prezzo** | 9,99 €, un solo pagamento, un anno di accesso |
+| **Prezzo** | 9,99 € per un telefono, un solo pagamento, un anno di accesso |
 | **Non include** | Biglietti degli eventi, pasti e trasporti |
 
 Un’ora è la durata delle registrazioni. Non ti promettiamo di vedere tutta Óbidos in quel tempo.
@@ -36,9 +36,9 @@ Un’ora è la durata delle registrazioni. Non ti promettiamo di vedere tutta Ó
 
 ## Dove passa
 
-Sale dalla porta bassa al castello e lascia la strada principale ogni volta che accanto c’è qualcosa di meglio. Vedrai i luoghi famosi e alcuni che quasi nessuno nota:
+Sale dalla porta bassa al castello e lascia spesso la strada principale per infilarsi nei vicoli. Vedrai i luoghi famosi e alcuni che quasi nessuno nota:
 
-- **La porta e gli azulejos.** Perché nessuno poteva entrare al galoppo.
+- **La porta e gli azulejos.** Perché il passaggio svolta due volte.
 - **Le mura.** Chi provò a prendere Óbidos e perché la città non aprì.
 - **Ginja e cioccolato.** Come un liquore di amarene è finito in un bicchiere che si mangia.
 - **La piazza delle regine.** Un regalo di nozze durato sei secoli.
@@ -51,7 +51,7 @@ L’ordine completo delle tappe non lo pubblichiamo qui. Nell’app le vedi tutt
 
 ## Come funziona
 
-1. **Acquista la guida.** Paghi una volta e ricevi il link di attivazione per email.
+1. **Acquista la guida.** Nella finestra d’acquisto scegli **italiano**: all’apertura è selezionato l’inglese. Viene chiesta anche una data, ma è solo indicativa e l’accesso dura un anno. Il link di attivazione arriva per email, di solito in pochi minuti.
 2. **Scarica il tour in Wi-Fi.** Poi mappa, GPS e audio funzionano senza dati.
 3. **Vai a Porta da Vila.** L’autobus da Lisbona ferma appena sotto.
 4. **Avvia tu ogni storia.** La mappa mostra dove sei. Niente parte finché non premi il tasto.
@@ -64,7 +64,7 @@ L’ordine completo delle tappe non lo pubblichiamo qui. Nell’app le vedi tutt
 | Partenza | Com’è | Ideale per |
 |---|---|---|
 | **8:30–9:30** | Quasi vuoto, negozi chiusi | Foto e ascolto tranquillo |
-| **10:00–11:00** | Bar e museo aperti, arrivano i gruppi | Il miglior compromesso |
+| **10:00–11:00** | Bar aperti e anche il museo (non di lunedì), arrivano i gruppi | Il miglior compromesso |
 | **11:00–14:00** | Rua Direita affollata | Vicoli o pranzo |
 | **Dalle 15:00** | I gruppi ripartono, luce più morbida | Mura e castello |
 | **Sera d’estate** | Negozi chiusi, strade vuote | Chi dorme qui |
@@ -75,9 +75,9 @@ Leggendo i racconti dei viaggiatori per questo sito abbiamo trovato sempre la st
 
 ## Si cammina sulle mura?
 
-Una tappa è sulle mura vicino alla porta e puoi ascoltarla senza fare tutto il giro. Il resto è nelle strade.
+Solo se vuoi. Una tappa parla delle mura, accanto alla scala della porta. Sali se scale e altezza non ti danno fastidio, oppure ascoltala da sotto e prosegui verso Rua Direita. Il resto è nelle strade.
 
-Se vuoi il giro completo, fallo dopo. La passeggiata finisce accanto al castello, dove ci sono scale per salire, e a quel punto sai che cosa stai guardando. Togli però le cuffie: il passaggio è stretto, dal lato interno non c’è parapetto e devi sentire chi arriva.
+Se vuoi camminare più a lungo sulle mura, fallo dopo. La passeggiata finisce accanto al castello, dove ci sono scale per salire, e a quel punto sai che cosa stai guardando. Togli però le cuffie: il passaggio è stretto, dal lato interno non c’è parapetto e devi sentire chi arriva.
 
 ---
 
@@ -98,7 +98,7 @@ Non è la scelta giusta se ami fare domande o vuoi che qualcuno ti organizzi la 
 - **Nei vicoli usa un solo auricolare:** passano furgoni e auto dei residenti.
 - **Non saltare le prime tappe fuori dalla porta.** Tutti tirano dritto davanti all’acquedotto, che invece spiega molto.
 - **Tieni la libreria per riposarti.** São Tiago è quasi alla fine e ha un tetto.
-- **Controlla gli eventi.** Con il Mercato Medievale, il Festival del Cioccolato e Vila Natal l’area alla fine del percorso è a pagamento.
+- **Controlla gli eventi.** Con il Mercato Medievale, il Festival del Cioccolato e Vila Natal l’area vicino alla fine del percorso è a pagamento. Qui trovi [date e prezzi](/obidos-castle-walls-tickets/).
 
 ---
 
@@ -117,7 +117,7 @@ Non è la scelta giusta se ami fare domande o vuoi che qualcuno ti organizzi la 
 Circa un’ora e mezza a piedi, con un’ora di audio in 25 tappe. Calcola tre ore se entri nelle chiese e nel museo.
 
 **Dove inizia e dove finisce?**
-Parte dall’acquedotto accanto a Porta da Vila e finisce nell’area del Mercato Medievale, vicino al castello.
+Parte da Porta da Vila, con una prima storia sull’acquedotto lì accanto, e finisce nella zona del castello. Dopo la tappa del Mercato Medievale restano altre due storie.
 
 **È in italiano?**
 Sì. C’è anche in inglese, spagnolo e tedesco.
@@ -129,7 +129,7 @@ Sì. Scaricala in Wi-Fi e avrai mappa, GPS e audio offline.
 No. La mappa mostra la tua posizione e avvii tu ogni storia.
 
 **Serve un biglietto per il percorso?**
-No. Le strade sono gratis. Si paga solo durante gli eventi nell’area del castello.
+In un giorno normale no. Durante il Mercato Medievale, il Festival del Cioccolato e Vila Natal l’area del castello è a pagamento, e questo riguarda le ultime tappe.
 
 ---
 

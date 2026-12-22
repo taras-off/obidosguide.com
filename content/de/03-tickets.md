@@ -1,17 +1,17 @@
 ---
 slug: obidos-castle-walls-tickets
 seo_title: "Burg und Stadtmauer Óbidos: Eintritt und Zeiten"
-meta: "Burg und Stadtmauer von Óbidos kosten keinen Eintritt. Wann Sie doch ein Ticket brauchen: Mittelaltermarkt, Schokoladenfestival, Vila Natal. Mit Zeiten."
+meta: "Burg und Stadtmauer von Óbidos kosten keinen Eintritt. Wann Sie doch ein Ticket brauchen: Mittelaltermarkt, Schokoladenfestival, Vila Natal. Mit Öffnungszeiten."
 h1: "Burg und Stadtmauer von Óbidos: Tickets, Preise und Öffnungszeiten"
 ---
 
 # Burg und Stadtmauer von Óbidos: Tickets, Preise und Öffnungszeiten
 
-**Kurz gesagt:** Für Óbidos brauchen Sie kein Ticket. Stadt, Burggelände und Mauerweg sind frei, ohne Kasse und feste Schließzeit. Das Innere der Burg ist ein Hotel und wird nicht besichtigt. Eintritt zahlen Sie nur bei Festen neben der Burg: Schokoladenfestival im März, Mittelaltermarkt im Juli, Vila Natal zu Weihnachten.
+**Kurz gesagt:** Für Óbidos brauchen Sie kein Ticket. Stadt, Burggelände und die offenen Abschnitte der Mauer sind frei, ohne Kasse und feste Schließzeit. Das Innere der Burg ist ein Hotel und wird nicht besichtigt. Eintritt zahlen Sie nur bei Festen neben der Burg: Schokoladenfestival im März, Mittelaltermarkt im Juli, Vila Natal zu Weihnachten.
 
-Die nützliche Frage lautet also nicht „Was kostet das?“, sondern „Was hat offen, wenn ich da bin?“. Museum und Hauptkirche schließen über Mittag, das Museum ruht montags, und ein Fest kann aus einer freien Aussicht eine kostenpflichtige machen.
+Die nützliche Frage lautet also nicht „Was kostet das?“, sondern „Was ist geöffnet, wenn ich ankomme?“. Museum und Hauptkirche schließen über Mittag, das Museum ist montags geschlossen, und ein Fest kann aus einer freien Aussicht eine kostenpflichtige machen.
 
-Freier Eintritt heißt auch: Niemand erklärt Ihnen etwas. Die Geschichten zu Tor, Königinnen und Burg erzählt unser [Audioguide für Óbidos](#audio). Er kostet 9,99 € für die ganze Stadt und läuft zu jeder Uhrzeit, genau wie die Mauer offen ist.
+Erklärungen finden Sie vor Ort nur wenige. Die Geschichten zu Tor, Königinnen und Burg erzählt unser [Audioguide für Óbidos](#audio). Er kostet 9,99 € für die ganze Stadt und läuft zu jeder Uhrzeit.
 
 ---
 
@@ -20,11 +20,11 @@ Freier Eintritt heißt auch: Niemand erklärt Ihnen etwas. Die Geschichten zu To
 | Ort | Preis | Öffnungszeiten |
 |---|---|---|
 | **Die ummauerte Stadt** | Frei | Immer offen |
-| **Stadtmauer** | Frei | Keine Tore, keine Kasse |
+| **Stadtmauer** | Frei | Keine Tore, keine Kasse; einzelne Abschnitte können gesperrt sein |
 | **Burggelände und Aussicht** | Frei, außer bei Festen | Offen an Tagen ohne Fest |
 | **Burg innen (Pousada)** | Gäste von Hotel und Restaurant | – |
 | **Stadtmuseum** | Kein Preis veröffentlicht | Di–So 9:30–13:00, 14:00–17:30 |
-| **Museum Abílio de Mattos e Silva** | Kein Preis veröffentlicht | Di–So 9:30–13:00, 14:00–17:30 |
+| **Museum Abílio de Mattos e Silva** | Kein Preis veröffentlicht | 9:30–13:00, 14:00–17:30, montags zu; zum Wochenende gibt es widersprüchliche Angaben, bitte vorher fragen |
 | **Kirche Santa Maria** | Frei | Apr.–Sept. 9:30–12:30, 14:30–19:00; Okt.–März bis 17:00 |
 | **Buchhandlung São Tiago** | Freier Zutritt | Täglich etwa 10:00–19:00 |
 
@@ -39,8 +39,12 @@ Dreimal im Jahr wird das Gelände neben der Burg zum Festplatz mit Zaun und Kass
 | Fest | Termin | Erwachsene | Kinder |
 |---|---|---|---|
 | **Óbidos Vila Natal** | 27.11.2026 – 3.1.2027; zu am 25.12. und 1.1. | 12 € | 8 € (3–11) |
-| **Schokoladenfestival** | März, Fr–So; Termin 2027 noch nicht auf der offiziellen Seite | 10 € (2026) | 8 € (4–11, 2026) |
+| **Schokoladenfestival** | März, Fr–So; Termin 2027 noch nicht auf der offiziellen Seite | 10 € (2026) | 8 € (3–11, 2026) |
 | **Mittelaltermarkt** | 15.–25. Juli 2027 | 12 € (2026) | 8 € (4–11, 2026) |
+
+**Vila Natal** verkauft Tickets mit fester Einlasszeit, die Sie beim Kauf wählen. Geöffnet ist ab 10:00 Uhr, je nach Tag bis 18:00, 20:00 oder 21:00 Uhr. Am 24. und 31. Dezember ist um 17:00 Uhr Schluss. Die Eingänge schließen eine Stunde vorher, an diesen beiden Tagen also um 16:00 Uhr.
+
+Offizielle Seiten: [Vila Natal](https://obidosvilanatal.pt/en/hours-and-prices), [Schokoladenfestival](https://festivalchocolate.cm-obidos.pt/horarios-e-precos/), [Mittelaltermarkt](https://mercadomedievalobidos.pt/horarios-precos/).
 
 Wer zum Mittelaltermarkt in stimmiger historischer Kleidung kommt, zahlt an der Kasse weniger: 2026 waren es 10 € statt 12 €. „Stimmig“ ist ernst gemeint. Turnschuhe, Jeans, Sonnenbrillen und Uhren sind laut Regeln tabu.
 
@@ -54,13 +58,13 @@ Die Meinungen gehen weit auseinander, und der Wochentag scheint den Ausschlag zu
 
 Ein Paar fuhr für einen **Sonntag** fast 300 km und wartete bei jeder Station 40 Minuten bis zwei Stunden. Es gab nur einen Eingang; wer hinausging, stand wieder an. Die Schokolade kauften sie am Ende im Supermarkt auf dem Heimweg. Eine andere Besucherin kam am letzten Tag eines März-Festivals, fand es brechend voll und trotzdem märchenhaft.
 
-Unser Schluss daraus: Kommen Sie an einem **Freitag**, sehen Sie sich alles an, bevor Sie das Gelände verlassen, und nehmen Sie Wasser und eine Kopfbedeckung mit. Gewartet wird im Freien.
+Nach diesen Berichten ist der **Freitag** wohl die bessere Wahl. Sehen Sie sich alles an, bevor Sie das Gelände verlassen, und nehmen Sie Wasser und eine Kopfbedeckung mit. Gewartet wird im Freien.
 
 ---
 
 ## Auf die Mauer: Zugänge und Sicherheit
 
-Die Mauer ist 1.565 Meter lang und bis zu 13 Meter hoch. Für die ganze Runde brauchen Sie 45 bis 60 Minuten.
+Die Mauer ist 1.565 Meter lang und bis zu 13 Meter hoch. Offene Abschnitte begehen Sie kostenlos. Für die ganze Runde brauchen Sie 45 bis 60 Minuten, sofern an dem Tag alle Abschnitte offen sind.
 
 - **An der Porta da Vila.** Die Treppe gleich hinter dem Haupttor. Am meisten genutzt, also am vollsten.
 - **An der Burg.** Treppen auf beiden Seiten. Besser, wenn Sie nur ein Stück gehen möchten.
@@ -83,7 +87,7 @@ Wer nur „die Burg besichtigen“ will, geht oft enttäuscht. Wer sie als Schlu
 
 ## Praktische Tipps
 
-- **Kommen Sie zwischen 9:30 und 12:30 Uhr,** wenn Museum und Santa Maria offen sein sollen.
+- **Kommen Sie Dienstag bis Sonntag zwischen 9:30 und 12:30 Uhr,** wenn Museum und Santa Maria offen sein sollen.
 - **Montags** lassen Sie das Museum aus und nehmen sich mehr Zeit für die Mauer.
 - **Kaufen Sie Festtickets online,** vor allem für Wochenenden im Dezember.
 - **Nehmen Sie den Aufgang an der Burg,** wenn es am Tor staut.
@@ -106,7 +110,7 @@ Wer nur „die Burg besichtigen“ will, geht oft enttäuscht. Wer sie als Schlu
 Nichts. Stadt, Mauer und Burggelände sind das ganze Jahr frei. Nur Feste neben der Burg brauchen ein Ticket.
 
 **Kostet die Stadtmauer von Óbidos etwas?**
-Nein. Sie ist frei, eine Buchung gibt es nicht.
+Nein. Die offenen Abschnitte sind frei, eine Buchung gibt es nicht.
 
 **Wann schließt die Stadtmauer?**
 Es gibt weder Tore noch feste Zeiten. Gehen Sie bei Tageslicht: Innen fehlt das Geländer, und Sie müssen jede Stufe sehen.

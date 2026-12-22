@@ -20,7 +20,7 @@ Si ya sabes que quieres ir por tu cuenta, aquí está la nuestra: el [paseo con 
 | | Excursión desde Lisboa | Guía local | Audioguía TouringBee |
 |---|---|---|---|
 | **Tiempo en Óbidos** | Alrededor de 1 hora | Unas 2 horas | El que quieras |
-| **Precio** | Unos 30–40 € por persona | Unos 25–35 € por persona | 9,99 € |
+| **Precio** | Unos 30–40 € por persona | Unos 25–35 € por persona | 9,99 € por móvil |
 | **Transporte** | Incluido | No incluido | No incluido; autobús 9,45 € por trayecto |
 | **Salida** | Fija, temprano | Fija o a petición | A cualquier hora |
 | **Preguntas** | Sí, si el grupo es pequeño | Sí | No |
@@ -28,7 +28,7 @@ Si ya sabes que quieres ir por tu cuenta, aquí está la nuestra: el [paseo con 
 | **Primera hora o noche** | No | Raras veces | Sí |
 | **Idiomas** | A menudo varios a la vez | Normalmente portugués, inglés y español | Español, inglés, alemán e italiano |
 
-*Precios vistos en diciembre de 2026. Cambian con la temporada.*
+*Los precios de los tours son ejemplos de ofertas consultadas en diciembre de 2026, no tarifas fijas. Cambian con la temporada.*
 
 ---
 
@@ -40,7 +40,7 @@ Pero ten claro lo que cuesta en tiempo. Con cuatro paradas, Óbidos es una foto,
 
 Antes de reservar, mira **cuánto paras en Óbidos** (algunas lo indican en minutos), **en cuántos idiomas** repite todo el guía y **dónde se come**.
 
-Puedes comparar las [excursiones que incluyen Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) y filtrar por tamaño de grupo.
+Puedes comparar las [excursiones que incluyen Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) y filtrar por tamaño de grupo. Mira también desde dónde salen: algunas parten de Oporto.
 
 ---
 
@@ -48,7 +48,7 @@ Puedes comparar las [excursiones que incluyen Óbidos](https://www.getyourguide.
 
 - **Te gusta preguntar.** Ninguna grabación responde a «¿y qué fue de ella?».
 - **Sois un grupo de amigos o una familia** y podéis repartir el precio de un guía privado.
-- **Quieres el Óbidos de hoy:** quién vive aquí, qué hacen los festivales con el pueblo, dónde come la gente.
+- **Quieres el Óbidos de hoy:** quién vive aquí, cómo cambian el pueblo los festivales, dónde come la gente.
 
 Algunos guías ofrecen también paseos a cambio de propina. Una familia que hizo uno se llevó los mejores detalles del viaje, de los desagües bajo las calles a un escalón de la muralla hecho más alto para que tropezara el enemigo. Los horarios cambian: pregunta en la oficina de turismo, junto al aparcamiento.
 
@@ -56,11 +56,13 @@ Algunos guías ofrecen también paseos a cambio de propina. Una familia que hizo
 
 ## Cuándo conviene ir por libre
 
-- **Quieres las 9:00 o las 19:00.** Son las mejores horas, y casi ningún tour sale entonces.
+- **Prefieres empezar a las 9:00 o a las 19:00.** Son las mejores horas, y casi ningún tour sale entonces.
 - **No quieres ir en grupo** por una calle estrecha y llena.
-- **Quieres pausas.** Comida, librería, media hora en la muralla. La historia espera.
+- **Te gusta hacer pausas.** Comida, librería, media hora en la muralla. La historia espera.
 - **Te quedas a dormir.** Una mitad por la tarde y otra por la mañana.
 - **Vas en coche** y no puedes prometer a nadie una hora de llegada.
+
+También puedes recorrer Óbidos sin ninguna guía. No cuesta nada, es fácil orientarse y la parte práctica está en [qué ver](/things-to-see-in-obidos/) y [cómo organizar la visita](/how-to-visit-obidos/). Lo que te pierdes son las historias, porque hay pocos carteles.
 
 ---
 
@@ -76,6 +78,7 @@ Para dos adultos desde Lisboa:
 
 | | Transporte | Tour | Total |
 |---|---|---|---|
+| **Solo autobús, sin guía** | 37,80 € | – | 37,80 € |
 | **Autobús + audioguía en un móvil** | 37,80 € | 9,99 € | unos 48 € |
 | **Autobús + visita en grupo** | 37,80 € | unos 50–70 € | unos 88–108 € |
 | **Excursión** | incluido | unos 60–80 € | unos 60–80 € |

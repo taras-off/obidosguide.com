@@ -125,3 +125,4 @@ h1,h2,h3,.brand,.fbrand{font-family:Georgia,"Iowan Old Style","Times New Roman",
 .tour h3{margin-top:2px}
 
 @media(min-width:900px){.tours.three{grid-template-columns:repeat(3,1fr)}}
+.pc-note{margin:12px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}

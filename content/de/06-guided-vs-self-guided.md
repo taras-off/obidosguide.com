@@ -1,6 +1,6 @@
 ---
 slug: obidos-guided-vs-self-guided-tour
-seo_title: "Óbidos Tour: Führung, Ausflug oder Audioguide?"
+seo_title: "Touren in Óbidos: Führung, Ausflug oder Audioguide?"
 meta: "Óbidos-Touren im Vergleich: Tagesausflug ab Lissabon, Führung vor Ort oder Audioguide. Preise, Zeit in der Stadt, Tempo und für wen sich was lohnt."
 h1: "Touren in Óbidos: Führung, Tagesausflug oder allein?"
 ---
@@ -9,7 +9,7 @@ h1: "Touren in Óbidos: Führung, Tagesausflug oder allein?"
 
 **Kurz gesagt:** Es gibt drei Arten, Óbidos zu erkunden. Ein Tagesausflug ab Lissabon zeigt bequem mehrere Orte, lässt aber nur etwa eine Stunde für Óbidos. Eine Führung vor Ort beantwortet rund zwei Stunden lang Ihre Fragen. Ein Audioguide kostet 9,99 €, beginnt, wann Sie möchten, und drängt nicht. Kommen Sie vor allem wegen Óbidos, nehmen Sie den Bus und dann Audioguide oder Führung.
 
-Wir machen selbst Audioguides, lesen Sie die Seite also mit diesem Wissen. Geschrieben ist sie so, wie wir es Freunden erklären würden, auch mit den Fällen, in denen Ausflug oder Führung besser passen.
+Wir bieten in Óbidos selbst einen Audioguide an, das sollten Sie wissen. Geschrieben ist die Seite so, wie wir es Freunden erklären würden, auch mit den Fällen, in denen Ausflug oder Führung besser passen.
 
 Sie wissen schon, dass Sie allein gehen möchten? Dann ist hier unser [Audio-Rundgang durch Óbidos](#audio): 25 Stationen, Offline-Karte und rund eine Stunde Geschichten auf Deutsch.
 
@@ -20,7 +20,7 @@ Sie wissen schon, dass Sie allein gehen möchten? Dann ist hier unser [Audio-Run
 | | Ausflug ab Lissabon | Führung vor Ort | TouringBee-Audioguide |
 |---|---|---|---|
 | **Zeit in Óbidos** | Etwa 1 Stunde | Etwa 2 Stunden | So lange Sie möchten |
-| **Preis** | Ca. 30–40 € pro Person | Ca. 25–35 € pro Person | 9,99 € |
+| **Preis** | Ca. 30–40 € pro Person | Ca. 25–35 € pro Person | 9,99 € pro Handy |
 | **Anreise** | Enthalten | Nicht enthalten | Nicht enthalten; Bus 9,45 € pro Strecke |
 | **Beginn** | Fest, früh am Morgen | Fest oder nach Absprache | Jederzeit |
 | **Fragen** | Ja, in kleinen Gruppen | Ja | Nein |
@@ -28,7 +28,7 @@ Sie wissen schon, dass Sie allein gehen möchten? Dann ist hier unser [Audio-Run
 | **Früh oder abends** | Nein | Selten | Ja |
 | **Sprachen** | Oft mehrere zugleich | Meist Portugiesisch, Englisch, Spanisch | Deutsch, Englisch, Spanisch, Italienisch |
 
-*Preise vom Dezember 2026. Sie schwanken mit der Saison.*
+*Die Tourpreise sind Beispiele aus Angeboten vom Dezember 2026, keine festen Tarife. Sie schwanken mit der Saison.*
 
 ---
 
@@ -40,7 +40,7 @@ Den Preis zahlen Sie in Zeit. Bei vier Stopps besteht Óbidos aus einem Foto, ei
 
 Prüfen Sie vor der Buchung, **wie lange in Óbidos gehalten wird** (manche nennen die Minuten), **in wie vielen Sprachen** alles wiederholt wird und **wo es Mittagessen gibt**.
 
-Hier vergleichen Sie [Tagesausflüge mit Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) und filtern nach Gruppengröße.
+Hier vergleichen Sie [Tagesausflüge mit Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) und filtern nach Gruppengröße. Achten Sie auch auf den Abfahrtsort: Manche starten in Porto.
 
 ---
 
@@ -50,17 +50,19 @@ Hier vergleichen Sie [Tagesausflüge mit Óbidos](https://www.getyourguide.com/o
 - **Sie sind mit Freunden oder Familie unterwegs** und teilen sich den Preis einer privaten Führung.
 - **Sie möchten auch das heutige Óbidos kennenlernen:** wer noch hier wohnt, was die Feste mit der Stadt machen, wo die Einheimischen essen.
 
-Manche Guides bieten auch Rundgänge auf Trinkgeldbasis an. Eine Familie nahm von so einem die besten Details der Reise mit, von den Abflüssen unter den Straßen bis zu einer Mauerstufe, die absichtlich höher ist, damit Angreifer stolpern. Die Zeiten wechseln, fragen Sie in der Touristeninformation am Parkplatz.
+Manche Guides bieten auch Rundgänge auf Trinkgeldbasis an. Eine Familie hat auf so einem Rundgang viel über die Stadt erfahren, von den Abflüssen unter den Straßen bis zu einer Mauerstufe, die absichtlich höher ist, damit Angreifer stolpern. Die Zeiten wechseln, fragen Sie in der Touristeninformation am Parkplatz.
 
 ---
 
 ## Wann es allein am besten geht
 
-- **Sie möchten um 9:00 oder 19:00 Uhr los.** Das sind die besten Stunden, und Touren gibt es dann kaum.
+- **Start um 9:00 oder 19:00 Uhr.** Das sind die besten Stunden, und Touren gibt es dann kaum.
 - **Sie möchten nicht als Gruppe** in einer engen, vollen Straße stehen.
-- **Sie möchten Pausen.** Essen, Buchhandlung, eine halbe Stunde auf der Mauer. Die Geschichte wartet.
+- **Pausen nach Lust und Laune.** Essen, Buchhandlung, eine halbe Stunde auf der Mauer. Die Geschichte wartet.
 - **Sie bleiben über Nacht.** Eine Hälfte am Abend, die andere am Morgen.
 - **Sie kommen mit dem Auto** und können niemandem eine Ankunftszeit versprechen.
+
+Sie können Óbidos auch ganz ohne Guide erkunden. Das kostet nichts, die Orientierung ist einfach, und das Praktische steht auf den Seiten [Sehenswürdigkeiten](/things-to-see-in-obidos/) und [Besuch planen](/how-to-visit-obidos/). Was dann fehlt, sind die Geschichten, denn Schilder gibt es wenige.
 
 ---
 
@@ -76,6 +78,7 @@ Für zwei Erwachsene ab Lissabon:
 
 | | Anreise | Tour | Gesamt |
 |---|---|---|---|
+| **Nur Bus, ohne Guide** | 37,80 € | – | 37,80 € |
 | **Bus + Audioguide auf einem Handy** | 37,80 € | 9,99 € | rund 48 € |
 | **Bus + Gruppenführung** | 37,80 € | ca. 50–70 € | ca. 88–108 € |
 | **Tagesausflug** | enthalten | ca. 60–80 € | ca. 60–80 € |

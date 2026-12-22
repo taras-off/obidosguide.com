@@ -1,17 +1,17 @@
 ---
 slug: things-to-see-in-obidos
-seo_title: "Óbidos Sehenswürdigkeiten: 15 lohnende Orte"
+seo_title: "Sehenswürdigkeiten in Óbidos: 15 lohnende Orte"
 meta: "Sehenswürdigkeiten in Óbidos: Porta da Vila, Stadtmauer, Santa Maria, Buchhandlung in der Kirche, Schaukel, Burg und stille Ecken, mit Zeiten und Tipps."
-h1: "Óbidos Sehenswürdigkeiten: 15 Orte, die Ihre Zeit wert sind"
+h1: "Sehenswürdigkeiten in Óbidos: 15 Orte, die Ihre Zeit wert sind"
 ---
 
-# Óbidos Sehenswürdigkeiten: 15 Orte, die Ihre Zeit wert sind
+# Sehenswürdigkeiten in Óbidos: 15 Orte, die Ihre Zeit wert sind
 
-**Kurz gesagt:** Die Sehenswürdigkeiten von Óbidos liegen in einem Mauerring: das gekachelte Tor Porta da Vila, der Mauerweg, die Kirche Santa Maria, das Stadtmuseum, die Buchhandlung in der Kirche São Tiago und die Burg. Mit zwei Stunden wählen Sie Tor, Santa Maria, Buchhandlung und ein Stück Mauer. Mit vier kommen Museum, Osttor und der Aussichtspunkt mit der Schaukel dazu.
+**Kurz gesagt:** Fast alle Sehenswürdigkeiten von Óbidos liegen in einem Mauerring: das gekachelte Tor Porta da Vila, der Mauerweg, die Kirche Santa Maria, das Stadtmuseum, die Buchhandlung in der Kirche São Tiago und die Burg. Mit zwei Stunden wählen Sie Tor, Santa Maria, Buchhandlung und ein Stück Mauer. Mit vier kommen Museum, Osttor und der Aussichtspunkt mit der Schaukel dazu.
 
 Die Liste führt ungefähr vom unteren Tor zur Burg. Sie ist keine Route: Die Stadt ist so klein, dass Sie an den meisten Orten zweimal vorbeikommen.
 
-Erklärungen finden Sie vor Ort wenige. Diese Lücke füllt unser [Audio-Rundgang durch Óbidos](#audio) mit 25 Stationen und den Geschichten dazu. Hier geht es um das Praktische: was es ist, warum es lohnt und wie Sie es am besten sehen.
+Erklärungen finden Sie vor Ort wenige. Diese Lücke füllt unser [Audio-Rundgang durch Óbidos](#audio) mit 25 Stationen und den Geschichten dazu. Hier geht es um das Praktische: was es ist, warum es sich lohnt und wie Sie es am besten sehen.
 
 ---
 
@@ -25,7 +25,7 @@ Drehen Sie sich vor dem Tor noch einmal um. Die lange Bogenreihe am Parkplatz br
 
 ## 2. Porta da Vila
 
-Das Haupttor ist ein Durchgang mit Knick, damit niemand geradewegs hineinstürmen konnte. Schauen Sie nach oben: eine Balkonkapelle voller blau-weißer Kacheln aus dem 18. Jahrhundert und eine bemalte Decke.
+Das Haupttor ist ein Durchgang mit einem scharfen Knick in der Mitte. Schauen Sie nach oben: eine Balkonkapelle voller blau-weißer Kacheln aus dem 18. Jahrhundert und eine bemalte Decke.
 
 Hier bleibt jeder stehen. Mittags fotografieren Sie vor allem fremde Handys. Vor 9:30 Uhr gehört das Tor Ihnen.
 
@@ -33,7 +33,7 @@ Hier bleibt jeder stehen. Mittags fotografieren Sie vor allem fremde Handys. Vor
 
 ## 3. Die Stadtmauer
 
-Der Ring ist 1.565 Meter lang und stellenweise 13 Meter hoch. Die ganze Runde dauert 45 bis 60 Minuten. Auf der einen Seite sehen Sie Gärten und Dächer, auf der anderen Weinberge und Felder.
+Der Ring ist 1.565 Meter lang und stellenweise 13 Meter hoch. Die ganze Runde dauert 45 bis 60 Minuten, wenn alle Abschnitte offen sind. Auf der einen Seite sehen Sie Gärten und Dächer, auf der anderen Weinberge und Felder.
 
 **Vorher lesen:** Innen gibt es kein Geländer, die Steine sind uneben, und es kommen Leute entgegen. Ein Besucher fasste es so zusammen: „Man muss darauf vertrauen, dass einen niemand schubst.“ Der Weg ist großartig, aber nicht für alle. Zugänge und Hinweise finden Sie auf unserer Seite über [Burg und Stadtmauer](/obidos-castle-walls-tickets/).
 
@@ -41,7 +41,7 @@ Der Ring ist 1.565 Meter lang und stellenweise 13 Meter hoch. Die ganze Runde da
 
 ## 4. Rua Direita
 
-Der Name bedeutet „gerade Straße“, und das stimmt fast. Seit Jahrhunderten verbindet sie Tor und Burg. Heute säumen sie Ginja, Keramik, Schokolade und Kork.
+Gerade ist die Straße nicht, und der Name behauptet es auch nicht. Laut dem Geschichtsprojekt der Gemeinde kommt *direita* von *direta*: der direkte Weg vom Haupttor zur Burg. Heute säumen Ginja-Stände und Läden mit Keramik, Schokolade und Korkwaren die Straße.
 
 Kommen Sie früh wegen der Häuser mit den blauen und gelben Streifen, spät wegen der Läden. Dazwischen nehmen Sie die Gassen.
 
@@ -63,7 +63,7 @@ Der einzige richtige Platz innerhalb der Mauern, ein paar Stufen unter der Haupt
 
 ## 7. Kirche Santa Maria
 
-Die Hauptkirche von Óbidos: Wände voller Kacheln aus dem 17. Jahrhundert, eine bemalte Decke und Bilder von Josefa de Óbidos.
+Die Hauptkirche von Óbidos. Barocke Kacheln vom Ende des 17. Jahrhunderts bedecken das Kirchenschiff, am Eingang gibt es auch Kachelbilder aus dem 18. Jahrhundert. Dazu kommen eine bemalte Decke und Bilder von Josefa de Óbidos.
 
 Am 15. August 1441 heiratete hier Prinz Afonso seine Cousine Isabel. Er war zehn, sie acht Jahre alt. Später regierte er als König Afonso V.
 
@@ -73,7 +73,7 @@ Am 15. August 1441 heiratete hier Prinz Afonso seine Cousine Isabel. Er war zehn
 
 ## 8. Stadtmuseum
 
-Ein kleines Museum in einem Stadthaus mit sakraler Kunst und Malerei des 16. und 17. Jahrhunderts. Ein Raum gehört Josefa de Óbidos, die von der Malerei lebte, als das nur sehr wenigen Frauen möglich war.
+Ein kleines Museum in einem Stadthaus mit sakraler Kunst und Malerei des 16. und 17. Jahrhunderts. Ein Raum ist Josefa de Óbidos gewidmet, die von der Malerei lebte, als das nur sehr wenigen Frauen möglich war.
 
 Mehr als eine halbe Stunde brauchen Sie selten. Mittags ist es ein guter Rückzugsort.
 
@@ -83,7 +83,7 @@ Mehr als eine halbe Stunde brauchen Sie selten. Mittags ist es ein guter Rückzu
 
 ## 9. Das alte jüdische Viertel
 
-Unterhalb von Santa Maria werden die Gassen schmaler, und die Läden verschwinden. Hier lag das kleine jüdische Viertel des Mittelalters. Achten Sie auf das Steinhaus mit den Spitzbögen, eines der meistfotografierten der Stadt.
+Unterhalb von Santa Maria werden die Gassen schmaler, und die Läden verschwinden. Alte Dokumente verorten das jüdische Viertel des Mittelalters rund um die Rua Nova. Achten Sie in diesen Gassen auch auf ein Steinhaus mit Spitzbögen. Es ist ein schönes Fotomotiv, einen Beleg für eine Verbindung zum Viertel haben wir aber nicht gefunden.
 
 Kommen Sie her, wenn Ihnen die Rua Direita zu viel wird. Es sind zwei Minuten, fühlt sich aber viel weiter an.
 
@@ -185,7 +185,7 @@ Am Hang innerhalb der Mauern. Der Weg beginnt an der Rua do Castelo in der Obers
 Nein. Seit 2015 trägt es den UNESCO-Titel Literaturstadt.
 
 **Was kann man montags in Óbidos machen?**
-Alles außer den Museen: Mauer, Kirchen, Buchhandlung und Gassen.
+Alles außer dem Stadtmuseum: Mauer, Kirchen, Buchhandlung und Gassen.
 
 ---
 

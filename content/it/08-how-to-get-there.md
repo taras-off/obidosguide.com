@@ -7,7 +7,7 @@ h1: "Da Lisbona a Óbidos: autobus, auto, treno o gita"
 
 # Da Lisbona a Óbidos: autobus, auto, treno o gita
 
-**In breve:** il modo più semplice per andare da Lisbona a Óbidos è l’autobus Rápida Verde da Campo Grande. Ci mette circa un’ora, costa 9,45 € a tratta e ferma appena sotto la porta principale. Il biglietto si compra dall’autista. In auto sono circa 80 chilometri di A8. Il treno è lento e con cambi. La gita ha senso se vuoi vedere anche Nazaré o Fátima.
+**In breve:** il modo più semplice per andare da Lisbona a Óbidos è l’autobus Rápida Verde da Campo Grande. Ci mette circa un’ora, costa 9,45 € a tratta e ferma appena sotto la porta principale. Il biglietto si compra dall’autista. In auto sono circa 80 chilometri di A8. Il treno impiega più tempo e bisogna cambiare. La gita ha senso se vuoi vedere anche Nazaré o Fátima.
 
 Non serve prenotare l’autobus e non serve un tour. Ti serve invece l’orario del ritorno: a metà giornata ne parte circa uno all’ora.
 
@@ -22,7 +22,7 @@ Il viaggio è anche il momento giusto per scaricare la nostra [passeggiata con a
 | **Autobus Rápida Verde** | Circa 1 ora | 9,45 € a tratta | Quasi tutti |
 | **Auto** | Circa 1 ora | Benzina, pedaggio A8, parcheggio | Óbidos più la costa |
 | **Treno** | Oltre 2 ore, con cambi | Tariffa regionale | Appassionati con tempo |
-| **Gita** | Tutto il giorno | Circa 30–40 € | Óbidos con Nazaré, Batalha, Fátima |
+| **[Gita](/obidos-guided-vs-self-guided-tour/)** | Tutto il giorno | Circa 30–40 € | Óbidos con Nazaré, Batalha, Fátima |
 
 ---
 
@@ -32,10 +32,12 @@ Il viaggio è anche il momento giusto per scaricare la nostra [passeggiata con a
 
 **Biglietti:** 9,45 € adulti, 4,75 € bambini da 4 a 12 anni, 7,55 € oltre i 65; sotto i 4 anni gratis. Dall’autista, alla biglietteria di Rodoviária do Oeste o nell’app MOOV-U. Non esiste l’andata e ritorno: paghi ogni tratta. Le tessere della metro di Lisbona non valgono.
 
-| Da Campo Grande | Partenze utili |
+> **Natale e Capodanno 2026/27.** La Rápida Verde non circola il **25 e il 26 dicembre né il 1° gennaio**, anche se Vila Natal il 26 è aperta. Il **24 e il 31 dicembre** l’orario è ridotto e l’ultimo autobus da Óbidos a Lisbona parte alle **17:15**. Ecco l’[orario delle feste](https://rodoviariadooeste.pt/wp-content/uploads/Periodo-Festivo-2026-2027-Rapida-Verde.pdf) (PDF).
+
+| Da Campo Grande | Partenze scelte |
 |---|---|
-| **Lunedì–venerdì** | 7:00, 8:00, 9:00, 10:00, 11:00, 11:30, 12:00, 13:00, 13:30, 14:00, poi ogni 15–30 minuti fino alle 20:00 |
-| **Weekend e festivi** | 7:30, 9:30, 10:30, 11:30, 12:30, 14:30, 15:30, 16:30, 17:00, 17:30 |
+| **Lunedì–venerdì** | 7:00, 8:00, 9:00, 10:00, 11:00, 11:30, 12:00, 13:00, 13:30, 14:00, poi ogni 15–30 minuti fino alle 20:00. La sera alcuni arrivano solo a Bombarral: controlla che il tuo fermi a Óbidos |
+| **Weekend e festivi** | 7:30, 9:30, 10:30, 11:30, 12:30, 14:30, 15:30, 16:30, 17:00, 17:30, 18:30, 19:30, 20:30, 21:30 |
 
 Punta a quello delle 9:00 nei feriali e a quello delle 9:30 nel weekend. Arrivi un’ora dopo, appena prima della folla.
 
@@ -43,12 +45,12 @@ Punta a quello delle 9:00 nei feriali e a quello delle 9:30 nel weekend. Arrivi 
 
 ## Il ritorno a Lisbona
 
-| Da Óbidos | Partenze del pomeriggio e della sera |
+| Da Óbidos | Partenze scelte del pomeriggio e della sera |
 |---|---|
 | **Lunedì–venerdì** | 13:15, 14:15, 14:45, 15:15, 16:15, 17:15, 18:15, 19:15, 20:15, 21:45 |
 | **Weekend e festivi** | 12:15, 13:15, 14:15, 15:15, 16:15, 17:15, 17:45, 18:15, 19:15, 20:15, 21:45 |
 
-*Orario di Rodoviária do Oeste valido dal 6 ottobre 2026. Nei periodi di vacanza cambia: controlla il giorno prima su rodoviariadooeste.pt.*
+*Orario di Rodoviária do Oeste valido dal 6 ottobre 2026. Non vale dal 24 al 26 dicembre, il 31 dicembre e il 1° gennaio. Elenco completo: [orario ufficiale](https://rodotejo.pt/wp-content/uploads/rapida_linha_verde.pdf) (PDF). Controllalo il giorno prima.*
 
 Quelli delle 17:15 e delle 18:15 sono i più richiesti nei weekend estivi e nei giorni di festival. Vai alla fermata 15 minuti prima, oppure cena e prendi quello delle 20:15.
 
@@ -56,7 +58,7 @@ Quelli delle 17:15 e delle 18:15 sono i più richiesti nei weekend estivi e nei 
 
 ## In auto
 
-Prendi la A8 verso nord ed esci alla 15, Óbidos. Sono circa 80 chilometri e un’ora senza traffico. La A8 è a pedaggio: paghi con carta o contanti al casello, oppure in automatico se l’auto a noleggio ha il dispositivo Via Verde. Chiedilo al ritiro.
+Prendi la A8 verso nord e prendi l’uscita 15 per Óbidos. Sono circa 80 chilometri e un’ora senza traffico. La A8 è a pedaggio: paghi con carta o contanti al casello, oppure in automatico se l’auto a noleggio ha il dispositivo Via Verde. Chiedilo al ritiro.
 
 **Nel borgo murato non si entra in auto,** anche se ogni tanto il navigatore lo propone.
 
@@ -71,7 +73,7 @@ Prendi la A8 verso nord ed esci alla 15, Óbidos. Sono circa 80 chilometri e un�
 | **Area sterrata oltre la strada** | Circa 5 minuti | Gratis secondo i visitatori; polvere e buche |
 | **Area camper** | Vicino all’acquedotto | A pagamento |
 
-Il Comune non pubblica le tariffe. Negli ultimi anni gli automobilisti hanno parlato di cifre tra meno di 1 € e 3 € l’ora: leggi il parcometro prima di allontanarti.
+Il Comune non pubblica le tariffe. Negli ultimi anni gli automobilisti hanno parlato di cifre tra meno di 1 € e 3 € l’ora: controlla la tariffa sul parcometro prima di allontanarti.
 
 Un visitatore ha pagato per un posto su uno sterrato e ne ha visto accanto uno uguale, gratis. Fai prima un giro con calma. A luglio, agosto, dicembre e nei weekend di festival arriva prima delle 10:00.
 
@@ -81,7 +83,7 @@ Un visitatore ha pagato per un posto su uno sterrato e ne ha visto accanto uno u
 
 Óbidos ha una stazione sulla linea dell’Oeste, a circa un chilometro dalle mura, con una bella salita. Da Lisbona ci vogliono ben più di due ore e almeno un cambio.
 
-La linea è in ammodernamento. Secondo notizie di novembre 2026, tra Torres Vedras e Caldas da Rainha i treni sono tornati, mentre più vicino a Lisbona li sostituiscono autobus. Controlla gli avvisi su cp.pt prima di scegliere. Per una gita in giornata vince l’autobus.
+La linea è in ammodernamento. Dal 15 novembre 2026 i treni circolano di nuovo tra Torres Vedras e Caldas da Rainha. Tra Mira Sintra-Meleças e Torres Vedras c’è un autobus sostitutivo che **non** trasporta sedie a rotelle, biciclette e monopattini. Leggi l’[avviso di CP](https://www.cp.pt/info/w/oeste-line), la compagnia ferroviaria, prima di scegliere. Per una gita in giornata vince l’autobus.
 
 ---
 

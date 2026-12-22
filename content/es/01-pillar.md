@@ -7,11 +7,11 @@ h1: "Óbidos, Portugal: guía completa para visitarlo por tu cuenta"
 
 # Óbidos, Portugal: guía completa para visitarlo por tu cuenta
 
-**En resumen:** Óbidos es una pequeña villa amurallada a una hora al norte de Lisboa. El pueblo, los exteriores del castillo y el camino de las murallas son gratis, sin taquilla ni hora de cierre. El autobús directo desde Campo Grande, en Lisboa, cuesta 9,45 €. Calcula de tres a cuatro horas, llega antes de las 10:30 o después de las 15:00 y lleva calzado que agarre: la muralla no tiene barandilla en el lado interior.
+**En resumen:** Óbidos es una pequeña villa amurallada a una hora al norte de Lisboa. El pueblo, los exteriores del castillo y los tramos abiertos de la muralla son gratis, sin taquilla ni hora de cierre. El autobús directo desde Campo Grande, en Lisboa, cuesta 9,45 €. Calcula de tres a cuatro horas, llega antes de las 10:30 o después de las 15:00 y lleva zapatos con suela antideslizante: la muralla no tiene barandilla en el lado interior.
 
 Durante unos seiscientos años esta villa fue de las reinas de Portugal. No es una forma de hablar: suyas eran las rentas y suyas las facturas de las iglesias y del acueducto. Hoy la mayoría ve una sola calle. Cruza la puerta, bebe un licor de guinda en un vasito de chocolate, hace una foto al castillo y vuelve al autobús.
 
-Esta guía es para quien quiere lo demás: qué merece tu tiempo, qué se paga, cuándo llegan y se van los grupos y cómo venir desde Lisboa sin excursión. Si también quieres las historias, nuestro [paseo con audioguía por Óbidos](#audio) empieza en el acueducto y la puerta principal y termina junto al castillo: 25 paradas, mapa sin conexión y alrededor de una hora de audio que pones tú.
+Esta guía es para quien quiere lo demás: qué merece tu tiempo, qué se paga, cuándo llegan y se van los grupos y cómo llegar desde Lisboa por tu cuenta. Si también quieres las historias, nuestro [paseo con audioguía por Óbidos](#audio) empieza en el acueducto y la puerta principal y termina junto al castillo: 25 paradas, mapa sin conexión y alrededor de una hora de audio que pones tú.
 
 ---
 
@@ -21,7 +21,7 @@ Esta guía es para quien quiere lo demás: qué merece tu tiempo, qué se paga, 
 |---|---|
 | **Dónde** | Centro de Portugal, a unos 80 km al norte de Lisboa y a 10 km del Atlántico |
 | **Entrada a la villa** | Gratis, de día y de noche |
-| **Murallas** | Gratis; 1.565 m de largo y hasta 13 m de alto; 45–60 minutos la vuelta entera |
+| **Murallas** | Gratis. 1.565 m de largo y hasta 13 m de alto. La vuelta entera lleva 45–60 minutos si están abiertos todos los tramos |
 | **Castillo** | Gratis por fuera; por dentro es un hotel, la Pousada |
 | **Museo Municipal** | Mar–dom 9:30–13:00 y 14:00–17:30; lunes cerrado |
 | **Tiempo necesario** | 3–4 horas; quédate a dormir si puedes |
@@ -87,13 +87,13 @@ Tampoco hay nadie en la puerta que te dé un folleto. Las piedras son gratis; lo
 
 ## Cuánto tiempo dedicar a Óbidos
 
-**De tres a cuatro horas** bastan a casi todos: la calle principal, dos o tres interiores, parte de la muralla y la comida.
+**De tres a cuatro horas** bastan a casi todos: la calle principal, dos o tres interiores, parte de la muralla y la comida. La vuelta completa a la muralla va aparte: súmale una hora.
 
 | Tu visita | Tiempo | Qué cabe |
 |---|---|---|
 | **Parada de autocar** | 60–90 min | La puerta, Rua Direita y una ginja |
 | **Visita corta** | 2 horas | Además, Santa María, la librería y un trozo de muralla |
-| **Medio día** | 3–4 horas | Además, el museo, la muralla entera y la comida |
+| **Medio día** | 3–4 horas | Además, el museo (los lunes no), un tramo más largo de muralla y la comida |
 | **Una noche** | Tarde y mañana | El pueblo vacío, atardecer y amanecer |
 
 Si tu excursión desde Lisboa incluye también Nazaré, Batalha y Fátima, tendrás alrededor de una hora. Te gustará Óbidos, pero no te dará tiempo a verlo.
@@ -163,7 +163,7 @@ Horarios, vuelta y aparcamiento: en [cómo ir de Lisboa a Óbidos](/how-to-get-t
 - **Sal de la Rua Direita.** Un callejón a la izquierda o a la derecha basta para dejar atrás a la gente.
 - **Primero bebe la ginja, luego cómete el vaso.** Al fondo puede haber una guinda con hueso.
 - **El año de las latas de sardinas no es una añada.** Es una idea para regalar en un cumpleaños.
-- **Haz una foto al horario de vuelta.** A mediodía sale un autobús a Lisboa cada hora, más o menos.
+- **Haz una foto al horario de vuelta.** A mediodía sale un autobús a Lisboa cada hora, más o menos. El 25 y el 26 de diciembre de 2026 y el 1 de enero de 2027 no hay ninguno.
 
 ---
 
@@ -183,7 +183,7 @@ Horarios, vuelta y aparcamiento: en [cómo ir de Lisboa a Óbidos](/how-to-get-t
 Sí, sobre todo si llegas pronto o te quedas hasta tarde. En pocos sitios de Portugal puedes rodear un pueblo entero por encima de sus murallas medievales, y gratis.
 
 **¿Es gratis entrar en Óbidos?**
-Sí. La villa, las murallas y los exteriores del castillo son gratis. Solo hay entrada para los eventos del recinto del castillo, como el Mercado Medieval o Vila Natal.
+Sí. La villa, los exteriores del castillo y los tramos abiertos de la muralla son gratis. Solo hay entrada para los eventos del recinto del castillo, como el Mercado Medieval o Vila Natal.
 
 **¿Se puede entrar en el castillo de Óbidos?**
 Solo como cliente del hotel o del restaurante. Las torres, la zona del patio y las vistas son para todos.

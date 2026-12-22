@@ -7,7 +7,7 @@ h1: "Come visitare Óbidos: ordine, orari e code"
 
 # Come visitare Óbidos: ordine, orari e code
 
-**In breve:** arriva prima delle 10:30 o dopo le 15:00 e vai controcorrente. Sali dai vicoli, guarda prima Santa Maria e il castello e tieni Rua Direita per il ritorno. Tre o quattro ore bastano per il borgo, un tratto di mura e il pranzo. Non c’è biglietto né coda all’ingresso; la folla sta tutta in una strada.
+**In breve:** arriva prima delle 10:30 o dopo le 15:00 e vai controcorrente. Sali dai vicoli, guarda prima Santa Maria e il castello e tieni Rua Direita per il ritorno. Tre o quattro ore bastano per il borgo, un tratto di mura e il pranzo. Non c’è biglietto né coda all’ingresso; la folla si concentra in una sola strada.
 
 Quasi tutti fanno la stessa cosa. Passano Porta da Vila, si fermano nei primi dieci metri a fotografare gli azulejos e salgono insieme per Rua Direita. Tra le 11:00 e le 14:00 quella strada è dei gruppi.
 
@@ -20,8 +20,8 @@ La buona notizia è che la folla resta lì. Giri nel primo vicolo e senti i tuoi
 | Hai | Fai così | Lascia perdere |
 |---|---|---|
 | **1 ora** | Porta, vicoli a sinistra, Santa Maria, ritorno da Rua Direita | Mura e museo |
-| **2 ore** | In più la libreria São Tiago e le mura vicino al castello | Il giro completo |
-| **3–4 ore** | In più il museo, tutte le mura e il pranzo | Niente di importante |
+| **2 ore** | In più la libreria São Tiago e le mura vicino al castello | Museo e giro completo |
+| **3–4 ore** | In più il museo, un tratto più lungo di mura e il pranzo | Il giro completo, a meno che non ti avanzi un’ora |
 | **Una sera e una mattina** | Tutto, due volte, con la luce giusta | Le ore centrali |
 
 ---
@@ -32,7 +32,7 @@ La buona notizia è che la folla resta lì. Giri nel primo vicolo e senti i tuoi
 
 **10:00. La porta.** Guarda gli azulejos e vai avanti. Tornerai da qui.
 
-**10:15. Santa Maria e il museo.** Aperti tutti e due e ancora tranquilli. Il museo è piccolo: mezz’ora basta e avanza.
+**10:15. Santa Maria e il museo.** Da martedì a domenica sono aperti tutti e due e ancora tranquilli. Il museo è piccolo: mezz’ora basta e avanza. **Di lunedì** è chiuso: resta di più a Santa Maria e scendi alla porta est, Porta do Vale.
 
 **11:00. La parte alta.** São Tiago, il castello, il belvedere. Quasi tutti i gruppi sono ancora in basso.
 
@@ -40,9 +40,9 @@ La buona notizia è che la folla resta lì. Giri nel primo vicolo e senti i tuoi
 
 **12:45. Pranzo in un vicolo.** I ristoranti sulla strada principale si riempiono per primi.
 
-**14:00. Rua Direita, ginja e negozi.** Ora è tutto aperto e vai via quando vuoi.
+**14:00. Rua Direita, ginja e negozi.** Ora i negozi sono tutti aperti e vai via quando vuoi.
 
-Se arrivi nel pomeriggio, inverti: prima la parte alta e la strada principale, le mura alla fine, con la luce migliore. Scendi prima che faccia buio.
+Se arrivi nel pomeriggio, comincia dalla parte alta e percorri un tratto di mura vicino al castello con l’ultima luce buona. Scendi dalle mura prima che faccia buio e finisci lungo Rua Direita.
 
 ---
 
@@ -51,9 +51,9 @@ Se arrivi nel pomeriggio, inverti: prima la parte alta e la strada principale, l
 All’ingresso di Óbidos non c’è coda. Si aspetta altrove:
 
 - **Sulla scala delle mura a Porta da Vila.** Chi sale incontra chi scende. Usa quella del castello.
-- **Alle finestre della ginja in Rua Direita** a mezzogiorno. Quella dopo serve la stessa cosa e davanti non ha nessuno.
-- **A pranzo, tra le 13:00 e le 14:00.** Una famiglia ha aspettato la cena un’ora e mezza. Le cucine portoghesi non corrono: non sederti a tavola 40 minuti prima dell’autobus.
-- **Ai festival.** Una domenica del Festival del Cioccolato i visitatori hanno parlato di attese da 40 minuti a due ore per attività.
+- **Ai chioschi di ginja lungo Rua Direita** a mezzogiorno. Quello dopo serve la stessa cosa e davanti non ha nessuno.
+- **A pranzo, tra le 13:00 e le 14:00.** Una famiglia ha aspettato la cena un’ora e mezza. Non sederti a tavola 40 minuti prima dell’autobus.
+- **Ai festival,** soprattutto di domenica. Date, prezzi ed esperienze sono nella pagina sui [biglietti per gli eventi](/obidos-castle-walls-tickets/).
 - **All’autobus del ritorno,** nei weekend estivi e nei giorni di evento. Vai alla fermata in anticipo.
 
 ---
@@ -120,7 +120,7 @@ A mezzogiorno sì. Prima delle 10:00 e di sera è un quieto borgo in collina.
 Sì, tranne le mura, che dal lato interno non hanno parapetto.
 
 **Si può entrare in auto?**
-No, passano solo residenti e consegne. Si parcheggia fuori; se dormi dentro, chiedi alla struttura come portare i bagagli.
+Di norma no. L’accesso è limitato e serve un permesso, quindi si parcheggia fuori. Alcune strutture possono richiederlo: se dormi dentro, chiedi se puoi avvicinarti in auto con i bagagli.
 
 ---
 

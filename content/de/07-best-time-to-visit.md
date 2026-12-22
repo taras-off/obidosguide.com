@@ -11,7 +11,7 @@ h1: "Beste Reisezeit für Óbidos: Monat, Wochentag und Uhrzeit"
 
 Wer nach Óbidos fragt, hört von zwei Städten. Die eine besteht aus Reisebussen und Selfiesticks, die andere aus weißen Wänden, Glocken und Schwalben. Die Adresse ist dieselbe, dazwischen liegen nur ein paar Stunden.
 
-Planen Sie für die stille. Unser [Audioguide für Óbidos](#audio) hat keine Öffnungszeiten: Sie können um 8:30 Uhr losgehen oder an einem Juniabend, wenn keine Gruppe mehr unterwegs ist.
+Wenn Sie es ruhiger mögen, kommen Sie früh oder spät am Tag. Unser [Audioguide für Óbidos](#audio) hat keine Öffnungszeiten: Sie können um 8:30 Uhr losgehen oder an einem Juniabend, wenn keine Gruppe mehr unterwegs ist.
 
 ---
 
@@ -20,13 +20,13 @@ Planen Sie für die stille. Unser [Audioguide für Óbidos](#audio) hat keine Ö
 | Uhrzeit | Das erwartet Sie |
 |---|---|
 | **Vor 9:30** | Leere Gassen, Läden zu, die besten Fotos vom Tor |
-| **9:30–10:30** | Museum und Kirche offen, erste Cafés, noch ruhig |
+| **9:30–10:30** | Kirche offen, das Museum auch (Di–So), erste Cafés, noch ruhig |
 | **11:00–14:00** | Der Höhepunkt; Seitengassen oder Mittagessen |
-| **15:00–17:00** | Die Gruppen fahren ab, alles hat noch offen |
+| **15:00–17:00** | Die Gruppen fahren ab. Das Museum hat bis 17:30 Uhr offen (Di–So), Santa Maria im Winter bis 17:00, von April bis September bis 19:00 Uhr |
 | **Letzte zwei Stunden Licht** | Ideal für Mauer und Burg |
-| **Nach dem Abendessen** | Ihre Stadt, wenn Sie übernachten |
+| **Nach dem Abendessen** | Ruhige Gassen, wenn Sie übernachten |
 
-Übernachtungsgäste erzählen zu jeder Jahreszeit dasselbe. Im Februar traf einer um 19:30 Uhr niemanden auf der Straße. Im Sommer aß ein anderer um 19:45 Uhr in Ruhe, die Reisebusse waren weg. Und morgens um 8:30 Uhr war der Ort „tot“, was durchaus freundlich gemeint war.
+Übernachtungsgäste erzählen zu jeder Jahreszeit dasselbe. Im Sommer aß einer um 19:45 Uhr in Ruhe, die Reisebusse waren weg. Und morgens um 8:30 Uhr war der Ort „tot“, was durchaus freundlich gemeint war.
 
 ---
 
@@ -50,13 +50,13 @@ Bis zum Atlantik sind es nur zehn Kilometer. Morgens kann es neblig sein und abe
 
 ## Feste: mitnehmen oder umgehen
 
-**Schokoladenfestival (März).** Skulpturen, Köche und Kostproben neben der Burg, Freitag bis Sonntag. 2026 lief es vom 6. bis 22. März. Für 2027 stand im Dezember noch kein Termin auf der offiziellen Seite. Nehmen Sie einen Freitag: An einem Sonntag warteten Besucher 40 Minuten bis zwei Stunden.
+**Schokoladenfestival (März).** Skulpturen, Köche und Kostproben neben der Burg, Freitag bis Sonntag. 2026 lief es vom 6. bis 22. März. Für 2027 stand im Dezember noch kein Termin auf der offiziellen Seite. Nehmen Sie möglichst einen Freitag: Sonntags sind die Schlangen am längsten.
 
 **Mittelaltermarkt (15.–25. Juli 2027).** Ritter, Turniere, Tavernen, Kostüme. 2026 kamen mehr als 150.000 Menschen. Werktags öffnete er erst am späten Nachmittag, am Wochenende am späten Vormittag; ein Dienstagmorgen in der Stadt war also noch recht normal. Eine Familie in Alltagskleidung hätte sich im Nachhinein gern verkleidet.
 
 **FÓLIO (7.–17. Oktober 2027).** Das Literaturfestival: Leser, Autoren und Konzerte, weniger Gedränge.
 
-**Vila Natal (27. November 2026 – 3. Januar 2027).** Ein Weihnachtsdorf für Kinder neben der Burg, mit Tickets für feste Zeitfenster. Wochenenden sind ausverkauft, die Parkplätze voll.
+**Vila Natal (27. November 2026 – 3. Januar 2027).** Ein Weihnachtsdorf für Kinder neben der Burg, mit Tickets für feste Zeitfenster. Am 24. und 31. Dezember schließt es um 17:00 Uhr, am 25. Dezember und 1. Januar bleibt es zu. An Wochenenden sind die Tickets schnell vergriffen, und die Parkplätze füllen sich. Sie kommen über die Feiertage aus Lissabon? Der direkte Bus fährt am 25. und 26. Dezember und am 1. Januar nicht: siehe [Busse an den Feiertagen](/how-to-get-to-obidos-from-lisbon/).
 
 Die Preise finden Sie auf unserer Seite über [Tickets für Burg und Feste](/obidos-castle-walls-tickets/).
 
@@ -64,7 +64,7 @@ Die Preise finden Sie auf unserer Seite über [Tickets für Burg und Feste](/obi
 
 ## Welcher Wochentag?
 
-**Dienstag bis Donnerstag** ist am besten. Die Museen haben offen, Feste sind keine.
+**Dienstag bis Donnerstag** ist am besten. Das Museum ist geöffnet, und das Schokoladenfestival läuft nur von Freitag bis Sonntag.
 
 **Montag** passt, wenn Sie das Museum nicht brauchen. Leer wird es nicht: Am Montag nach dem Schokoladenfestival traf ein Besucher immer noch Gruppen aus mehreren Kontinenten.
 
@@ -125,7 +125,7 @@ Vom 15. bis 25. Juli.
 Im März. Im Dezember 2026 stand der genaue Termin noch nicht auf der offiziellen Seite.
 
 **Hat Óbidos montags offen?**
-Stadt, Mauer und Kirchen ja. Die Museen sind zu.
+Stadt, Mauer und Kirchen ja. Das Stadtmuseum ist zu.
 
 ---
 

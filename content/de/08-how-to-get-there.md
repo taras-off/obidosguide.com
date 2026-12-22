@@ -7,7 +7,7 @@ h1: "Von Lissabon nach Óbidos: Bus, Auto, Zug oder Ausflug"
 
 # Von Lissabon nach Óbidos: Bus, Auto, Zug oder Ausflug
 
-**Kurz gesagt:** Am einfachsten kommen Sie von Lissabon nach Óbidos mit dem Bus Rápida Verde ab Campo Grande. Er braucht rund eine Stunde, kostet 9,45 € pro Strecke und hält direkt unterhalb des Haupttors. Das Ticket kaufen Sie beim Fahrer. Mit dem Auto sind es rund 80 Kilometer auf der A8. Der Zug ist langsam, mit Umsteigen. Ein Ausflug lohnt sich, wenn Sie auch Nazaré oder Fátima sehen möchten.
+**Kurz gesagt:** Am einfachsten kommen Sie von Lissabon nach Óbidos mit dem Bus Rápida Verde ab Campo Grande. Er braucht rund eine Stunde, kostet 9,45 € pro Strecke und hält direkt unterhalb des Haupttors. Das Ticket kaufen Sie beim Fahrer. Mit dem Auto sind es rund 80 Kilometer auf der A8. Mit dem Zug dauert es länger, und Sie müssen umsteigen. Ein Ausflug lohnt sich, wenn Sie auch Nazaré oder Fátima sehen möchten.
 
 Den Bus müssen Sie nicht buchen, eine Tour brauchen Sie auch nicht. Wichtig ist der Fahrplan für die Rückfahrt: Mittags fährt ungefähr einmal pro Stunde ein Bus.
 
@@ -22,7 +22,7 @@ Unterwegs können Sie gut unseren [Audio-Rundgang durch Óbidos](#audio) laden. 
 | **Bus Rápida Verde** | Rund 1 Stunde | 9,45 € pro Strecke | Fast alle |
 | **Auto** | Rund 1 Stunde | Benzin, Maut A8, Parken | Óbidos plus Küste |
 | **Zug** | Über 2 Stunden, mit Umsteigen | Regionaltarif | Bahnfans mit Zeit |
-| **Ausflug** | Ganzer Tag | Ca. 30–40 € | Óbidos mit Nazaré, Batalha, Fátima |
+| **[Ausflug](/obidos-guided-vs-self-guided-tour/)** | Ganzer Tag | Ca. 30–40 € | Óbidos mit Nazaré, Batalha, Fátima |
 
 ---
 
@@ -32,10 +32,12 @@ Unterwegs können Sie gut unseren [Audio-Rundgang durch Óbidos](#audio) laden. 
 
 **Tickets:** Erwachsene 9,45 €, Kinder von 4 bis 12 Jahren 4,75 €, ab 65 Jahren 7,55 €, unter 4 frei. Beim Fahrer, am Schalter von Rodoviária do Oeste oder in der App MOOV-U. Ein Rückfahrticket gibt es nicht, Sie zahlen jede Strecke. Karten der Lissabonner Metro gelten nicht.
 
-| Ab Campo Grande | Praktische Abfahrten |
+> **Weihnachten und Neujahr 2026/27.** Am **25. und 26. Dezember und am 1. Januar** fährt keine Rápida Verde, obwohl Vila Natal am 26. geöffnet ist. Am **24. und 31. Dezember** gilt ein reduzierter Fahrplan, der letzte Bus von Óbidos nach Lissabon fährt um **17:15 Uhr**. Hier ist der [Feiertagsfahrplan](https://rodoviariadooeste.pt/wp-content/uploads/Periodo-Festivo-2026-2027-Rapida-Verde.pdf) (PDF).
+
+| Ab Campo Grande | Ausgewählte Abfahrten |
 |---|---|
-| **Montag–Freitag** | 7:00, 8:00, 9:00, 10:00, 11:00, 11:30, 12:00, 13:00, 13:30, 14:00, danach alle 15–30 Minuten bis 20:00 |
-| **Wochenende und Feiertage** | 7:30, 9:30, 10:30, 11:30, 12:30, 14:30, 15:30, 16:30, 17:00, 17:30 |
+| **Montag–Freitag** | 7:00, 8:00, 9:00, 10:00, 11:00, 11:30, 12:00, 13:00, 13:30, 14:00, danach alle 15–30 Minuten bis 20:00. Abends fahren einige Busse nur bis Bombarral, achten Sie auf den Halt in Óbidos |
+| **Wochenende und Feiertage** | 7:30, 9:30, 10:30, 11:30, 12:30, 14:30, 15:30, 16:30, 17:00, 17:30, 18:30, 19:30, 20:30, 21:30 |
 
 Gut sind werktags der Bus um 9:00 Uhr und am Wochenende der um 9:30 Uhr. Eine Stunde später sind Sie da, kurz vor der Menge.
 
@@ -43,12 +45,12 @@ Gut sind werktags der Bus um 9:00 Uhr und am Wochenende der um 9:30 Uhr. Eine St
 
 ## Der Bus zurück nach Lissabon
 
-| Ab Óbidos | Abfahrten nachmittags und abends |
+| Ab Óbidos | Ausgewählte Abfahrten nachmittags und abends |
 |---|---|
 | **Montag–Freitag** | 13:15, 14:15, 14:45, 15:15, 16:15, 17:15, 18:15, 19:15, 20:15, 21:45 |
 | **Wochenende und Feiertage** | 12:15, 13:15, 14:15, 15:15, 16:15, 17:15, 17:45, 18:15, 19:15, 20:15, 21:45 |
 
-*Fahrplan von Rodoviária do Oeste, gültig ab 6. Oktober 2026. In Ferienzeiten gelten andere Zeiten, sehen Sie am Vortag auf rodoviariadooeste.pt nach.*
+*Fahrplan von Rodoviária do Oeste, gültig ab 6. Oktober 2026. Er gilt nicht vom 24. bis 26. Dezember, am 31. Dezember und am 1. Januar. Alle Fahrten: [offizieller Fahrplan](https://rodotejo.pt/wp-content/uploads/rapida_linha_verde.pdf) (PDF). Sehen Sie am Vortag noch einmal nach.*
 
 Um 17:15 und 18:15 Uhr wird es an Sommerwochenenden und Festtagen voll. Seien Sie 15 Minuten früher da, oder essen Sie zu Abend und nehmen den Bus um 20:15 Uhr.
 
@@ -71,7 +73,7 @@ Fahren Sie auf der A8 nach Norden bis Ausfahrt 15, Óbidos. Das sind rund 80 Kil
 | **Unbefestigte Fläche gegenüber der Straße** | Etwa 5 Minuten | Laut Besuchern kostenlos; staubig, uneben |
 | **Wohnmobilplatz** | Nahe dem Aquädukt | Kostenpflichtig |
 
-Die Stadt veröffentlicht keine Preise. Autofahrer nannten in den letzten Jahren zwischen unter 1 € und 3 € pro Stunde. Lesen Sie den Automaten, bevor Sie losgehen.
+Die Stadt veröffentlicht keine Preise. Autofahrer nannten in den letzten Jahren Preise von weniger als 1 € bis 3 € pro Stunde. Prüfen Sie den Tarif am Parkautomaten, bevor Sie losgehen.
 
 Ein Besucher zahlte für einen Platz auf einer Schotterfläche und entdeckte daneben eine gleiche, kostenlose. Drehen Sie also erst eine langsame Runde. Im Juli, August, Dezember und an Festwochenenden kommen Sie vor 10:00 Uhr.
 
@@ -81,7 +83,7 @@ Ein Besucher zahlte für einen Platz auf einer Schotterfläche und entdeckte dan
 
 Óbidos hat einen Bahnhof an der Oeste-Linie, etwa einen Kilometer von der Mauer, mit steilem Weg hinauf. Ab Lissabon dauert es deutlich über zwei Stunden mit mindestens einem Umstieg.
 
-Die Strecke wird modernisiert. Laut Angaben vom November 2026 fahren zwischen Torres Vedras und Caldas da Rainha wieder Züge, näher an Lissabon ersetzen Busse sie. Sehen Sie vorher auf cp.pt nach. Für einen Tagesausflug gewinnt der Bus.
+Die Strecke wird modernisiert. Seit dem 15. November 2026 fahren zwischen Torres Vedras und Caldas da Rainha wieder Züge. Zwischen Mira Sintra-Meleças und Torres Vedras fährt ein Ersatzbus, der **keine** Rollstühle, Fahrräder oder Tretroller mitnimmt. Lesen Sie vorher den [Hinweis der Bahngesellschaft CP](https://www.cp.pt/info/w/oeste-line). Für einen Tagesausflug gewinnt der Bus.
 
 ---
 

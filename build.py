@@ -23,6 +23,8 @@ PRODUCT = '1050678'                                 # obidost1
 SKU = 'obidost1'
 TODAY = '2026-12-22'
 SITE_NAME = 'Óbidos Guide'
+ANALYTICS = False   # set True only once Zaraz + the consent banner are live: it brings back the "Cookie settings" link. Update legal/*.json (Analytics) at the same time
+COOKIE_LINK = '<a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){{zaraz.showConsentModal();}}return false;">{}</a>'
 HERO = ('castle-from-wall-768.webp', 'castle-from-wall-1600.webp')
 PRODUCT_IMG = 'castle-wall-gate-1024.webp'
 
@@ -205,6 +207,7 @@ def product_block(lang, uid='pc'):
 <div class="pc-price">{t["pc_price"]} <small>{t["pc_access"]}</small></div>
 <ul class="features">{feats}</ul>
 <div class="pc-btns">{bokun(lang, "btn bokunButton", t["pc_buy"])}<button type="button" class="btn outline" onclick="var a=document.getElementById('{uid}-audio');a.paused?a.play():a.pause();">{t["pc_demo"]}</button></div>
+<p class="pc-note">{t["pc_note"]}</p>
 <audio id="{uid}-audio" preload="none" src="/audio/{SKU}_{lang}_intro.mp3"></audio>
 </div></div>
 '''
@@ -244,7 +247,7 @@ def footer(lang):
     return f'''<footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">{t["brand_a"]}<span>{t["brand_b"]}</span></div><p class="small">{t["project"]}</p></div>
 <div><h3>{t["explore"]}</h3><a href="{root}{SELF_SLUG}/">{t["app"]}</a><a href="{root}guides/">{t["all_guides"]}</a><a href="{SHOP.get(lang, SHOP["en"])}" target="_blank" rel="noopener">{t["all_tours"]}</a></div>
-<div><h3>{t["legal"]}</h3><a href="{pp}">{t["privacy"]}</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">{t["terms"]}{"" if lang == "en" else " (EN)"}</a><a href="{ad}">{t["disclosure"]}</a><a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){{zaraz.showConsentModal();}}return false;">{t["cookies"]}</a></div>
+<div><h3>{t["legal"]}</h3><a href="{pp}">{t["privacy"]}</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">{t["terms"]}{"" if lang == "en" else " (EN)"}</a><a href="{ad}">{t["disclosure"]}</a>{COOKIE_LINK.format(t["cookies"]) if ANALYTICS else ""}</div>
 <div><h3>{t["contact"]}</h3><a href="mailto:info@touringbee.com">info@touringbee.com</a><a href="https://www.instagram.com/touringbeeapp" target="_blank" rel="noopener">Instagram</a></div>
 <div><h3>{t["languages"]}</h3>{langs}</div>
 </div>
@@ -467,6 +470,9 @@ def build_lang(lang, arts, menu):
 <div class="wrap prose"><ul class="related">{items}</ul>{product_block(lang)}</div></main>{footer(lang)}{BOKUN_JS}</body></html>'''
     write(path_for(lang, 'guides'), out)
 
+def legal_alts(lp):
+    return '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{p}">' for l, p in lp.items()) + f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{lp["en"]}">'
+
 def legal_pages():
     for lang in LANGS:
         pre = '' if lang == 'en' else f'/{lang}'
@@ -479,6 +485,7 @@ def legal_pages():
             lp = {l: ('' if l == 'en' else '/' + l) + '/' + fn[:-5] for l in LANGS}
             out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(page["title"])} | {SITE_NAME}</title><meta name="description" content="{html.escape(page["title"])}"><link rel="canonical" href="{url}">
+{legal_alts(lp)}
 <link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}',{{scope:'persist'}});</script></head><body>
 {header(lang, "", MENU[lang], lp)}<main id="main"><div class="arthero"><div class="wrap"><h1>{html.escape(page["title"])}</h1></div></div><div class="wrap prose">{page["html"]}</div></main>{footer(lang)}</body></html>'''
             write(f'{pre}/{fn}', out)
@@ -529,6 +536,10 @@ def main():
             alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{path_for(l, s)}"/>' for l in av)
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{path_for("en", s)}"/>'
             urls.append(f'<url><loc>{BASE}{path_for(lang, s)}</loc><lastmod>{TODAY}</lastmod>{alts}</url>')
+    for name in ('privacy-policy', 'affiliate-disclosure'):
+        lp = {l: ('' if l == 'en' else '/' + l) + '/' + name for l in LANGS}
+        alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in lp.items()) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{lp["en"]}"/>'
+        urls += [f'<url><loc>{BASE}{p}</loc><lastmod>{TODAY}</lastmod>{alts}</url>' for p in lp.values()]
     write('/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(urls) + '\n</urlset>\n')
     write('/robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
     lines = ['# Óbidos Guide', '', '> Independent guide to visiting Óbidos, Portugal, on your own: the free town walls and castle grounds, museum and church hours, festival tickets and dates, the quiet hours, the bus from Lisbon and parking, plus the TouringBee self-guided audio walk (25 stops, about 1 hour of audio, about 1.5 hours of walking, €9.99, offline, in English, Spanish, German and Italian).', '']

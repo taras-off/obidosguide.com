@@ -7,7 +7,7 @@ h1: "Óbidos, Portugal: The Complete Guide to Walking It on Your Own"
 
 # Óbidos, Portugal: The Complete Guide to Walking It on Your Own
 
-**Quick answer:** Óbidos is a small walled town about an hour north of Lisbon. The town, the castle grounds and the walk along the walls are free, with no ticket office and no closing time. The direct bus from Lisbon's Campo Grande costs €9.45. Give Óbidos three to four hours, arrive before 10:30 or after 15:00, and wear shoes with grip, because the wall walk has no railing on the town side.
+**Quick answer:** Óbidos is a small walled town about an hour north of Lisbon. The town, the castle grounds and the open sections of the walls are free, with no ticket office and no closing time. The direct bus from Lisbon's Campo Grande costs €9.45. Give Óbidos three to four hours, arrive before 10:30 or after 15:00, and wear shoes with grip, because the wall walk has no railing on the town side.
 
 For about six hundred years this town belonged to the queens of Portugal. Not as a figure of speech: the income was theirs, and so were the bills for its churches and its aqueduct. Today most visitors see one street of it. They go through the gate, drink a cherry liqueur from a chocolate cup, photograph the castle and go back to the bus.
 
@@ -21,7 +21,7 @@ This guide is for people who want the rest. It covers what is worth your time, w
 |---|---|
 | **Where** | Central Portugal, about 80 km north of Lisbon and 10 km from the Atlantic |
 | **Entry to the town** | Free, day and night |
-| **Walls** | Free; 1,565 m long, up to 13 m high; 45–60 minutes for the full circuit |
+| **Walls** | Free. 1,565 m long, up to 13 m high. The full circuit takes 45–60 minutes when every section is open |
 | **Castle** | Free from outside; the inside is a hotel, the Pousada |
 | **Municipal Museum** | Tue–Sun 9:30–13:00 and 14:00–17:30; closed Monday |
 | **Time needed** | 3–4 hours; stay the night if you can |
@@ -47,7 +47,7 @@ What people come for:
 - **Santa Maria.** The parish church with tiled walls and paintings by Josefa de Óbidos.
 - **Ginja.** Sour cherry liqueur, usually served in a small chocolate cup.
 
-> **What visitors notice about the crowds.** One traveller who slept inside the walls in February walked the main street at 19:30 and met nobody. The same gate at midday had been so full of people filming that he compared it to a zombie film. It is the same town. Only the hour is different.
+> **What visitors notice about the crowds.** One traveller who stayed inside the walls in February walked the main street at 19:30 and met nobody. The same gate at midday had been so full of people filming that he compared it to a zombie film. It is the same town. Only the hour is different.
 
 ---
 
@@ -59,7 +59,7 @@ The essentials fit into a walk of just over a kilometre. You will find the detai
 |---|---|---|
 | **Porta da Vila** | The zigzag gate with blue-and-white tiles | Free |
 | **Rua Direita** | The main street; lovely early, packed at noon | Free |
-| **Santa Maria church** | Tiled interior, scene of a royal child wedding in 1441 | Free |
+| **Santa Maria church** | Tiled interior; two young royals married here in 1441 | Free |
 | **Municipal Museum** | Josefa de Óbidos and sacred art, small and quiet | No fee published |
 | **São Tiago bookshop** | A working bookshop inside a church | Free |
 | **Castle** | Towers, courtyard and viewpoint | Free outside |
@@ -87,13 +87,13 @@ There is nobody at the entrance to hand you a leaflet either. Free entry covers 
 
 ## How long to spend in Óbidos
 
-**Three to four hours** is right for most people: the main street, two or three interiors, part of the walls and lunch.
+**Three to four hours** is right for most people: the main street, two or three interiors, part of the walls and lunch. The full wall circuit is an extra: add an hour for it.
 
 | Your visit | Time | What fits |
 |---|---|---|
 | **Coach stop** | 60–90 min | Gate, Rua Direita, one ginja |
 | **Short visit** | 2 hours | Add Santa Maria, the bookshop and a stretch of wall |
-| **Half day** | 3–4 hours | Add the museum, the full circuit and lunch |
+| **Half day** | 3–4 hours | Add the museum (not on Mondays), a longer stretch of wall and lunch |
 | **Overnight** | Evening and morning | The empty town, sunset and sunrise light |
 
 If your day trip from Lisbon also includes Nazaré, Batalha and Fátima, expect about an hour here. That is enough to like Óbidos and not enough to see it.
@@ -163,7 +163,7 @@ Timetables, return buses and parking advice are on our page about [getting from 
 - **Turn off Rua Direita.** One lane to the left or right is enough to lose the crowd.
 - **Drink the ginja first, then eat the cup.** There may be a cherry at the bottom, with a stone in it.
 - **Don't read the years on sardine tins as vintages.** The date is a birthday-present idea. The sardines are the same.
-- **Take a photo of the return timetable.** In the middle of the day buses back to Lisbon run about once an hour.
+- **Take a photo of the return timetable.** In the middle of the day buses back to Lisbon run about once an hour, and there are none at all on 25 and 26 December 2026 and 1 January 2027.
 
 ---
 
@@ -183,7 +183,7 @@ Timetables, return buses and parking advice are on our page about [getting from 
 Yes, especially if you come early or stay late. It is one of the few places in Portugal where you can walk around a whole town on top of its medieval walls, free of charge.
 
 **Is it free to enter Óbidos?**
-Yes. The town, the walls and the castle grounds are free. Tickets are needed only for events held in the castle enclosure, such as the Medieval Market or Vila Natal.
+Yes. The town, the castle grounds and the open sections of the walls are free. Tickets are needed only for events held in the castle enclosure, such as the Medieval Market or Vila Natal.
 
 **Can you go inside Óbidos Castle?**
 Only as a guest of the hotel or its restaurant. Everyone can see the towers, the courtyard area and the views around it.

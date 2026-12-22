@@ -7,7 +7,7 @@ h1: "Qué ver en Óbidos: 15 lugares que merecen tu tiempo"
 
 # Qué ver en Óbidos: 15 lugares que merecen tu tiempo
 
-**En resumen:** lo que hay que ver en Óbidos cabe en un anillo de murallas: la puerta con azulejos de la Porta da Vila, el camino de ronda, la iglesia de Santa María, el Museo Municipal, la librería en la iglesia de São Tiago y el castillo. Con dos horas, elige la puerta, Santa María, la librería y un tramo de muralla. Con cuatro, suma el museo, la puerta del este y el mirador del columpio.
+**En resumen:** casi todo lo que hay que ver en Óbidos cabe en un anillo de murallas: Porta da Vila, la puerta decorada con azulejos, el camino de ronda, la iglesia de Santa María, el Museo Municipal, la librería en la iglesia de São Tiago y el castillo. Con dos horas, elige la puerta, Santa María, la librería y un tramo de muralla. Con cuatro, suma el museo, la puerta del este y el mirador del columpio.
 
 La lista va más o menos de la puerta de abajo al castillo. Son lugares, no una ruta: el pueblo es tan pequeño que pasarás dos veces por casi todos.
 
@@ -25,7 +25,7 @@ Antes de cruzar la puerta, date la vuelta. La larga fila de arcos junto al aparc
 
 ## 2. Porta da Vila
 
-La puerta principal es un pasaje en recodo, para que nadie pudiera entrar de golpe. Mira hacia arriba: hay una capilla en un balcón, forrada de azulejos del siglo XVIII, y un techo pintado.
+La puerta principal es un pasaje con un giro brusco en medio. Mira hacia arriba: hay una capilla en un balcón, forrada de azulejos del siglo XVIII, y un techo pintado.
 
 También es donde se para todo el mundo. A mediodía fotografiarás los móviles de los demás. Antes de las 9:30 es tuya.
 
@@ -33,7 +33,7 @@ También es donde se para todo el mundo. A mediodía fotografiarás los móviles
 
 ## 3. Las murallas
 
-El anillo mide 1.565 metros y llega a 13 de altura. La vuelta entera lleva de 45 a 60 minutos. A un lado ves jardines y tejados; al otro, viñas y campos.
+El anillo mide 1.565 metros y llega a 13 de altura. La vuelta entera lleva de 45 a 60 minutos si están abiertos todos los tramos. A un lado ves jardines y tejados; al otro, viñas y campos.
 
 **Lee esto antes:** por dentro no hay barandilla, la piedra es irregular y la gente camina en los dos sentidos. Un visitante lo resumió así: «Tienes que confiar en que nadie te empuje». Es una maravilla y no es para todos. Accesos y seguridad, en nuestra página sobre [el castillo y las murallas](/obidos-castle-walls-tickets/).
 
@@ -41,7 +41,7 @@ El anillo mide 1.565 metros y llega a 13 de altura. La vuelta entera lleva de 45
 
 ## 4. Rua Direita
 
-El nombre significa «calle recta», y casi lo es. Lleva siglos uniendo la puerta y el castillo. Hoy está llena de ginja, cerámica, chocolate y corcho.
+Recta no es, y el nombre tampoco lo dice. Según el proyecto municipal de historia local, *direita* viene de *direta*: el camino directo de la puerta principal al castillo. Hoy hay puestos de ginja y tiendas de cerámica, chocolate y artículos de corcho.
 
 Ven temprano por las casas, con sus franjas azules y amarillas, y tarde por las tiendas. Entre medias, usa los callejones.
 
@@ -63,7 +63,7 @@ La única plaza de verdad dentro de las murallas, unos escalones por debajo de l
 
 ## 7. Iglesia de Santa María
 
-La iglesia principal de Óbidos. Paredes cubiertas de azulejos del siglo XVII, techo pintado y cuadros de Josefa de Óbidos.
+La iglesia principal de Óbidos. La nave está cubierta de azulejos barrocos de finales del siglo XVII, y junto a la entrada hay paneles del XVIII. El techo está pintado y hay cuadros de Josefa de Óbidos.
 
 El 15 de agosto de 1441 se casaron aquí el infante Alfonso y su prima Isabel. Él tenía diez años y ella, ocho. Después reinó como Alfonso V de Portugal.
 
@@ -73,7 +73,7 @@ El 15 de agosto de 1441 se casaron aquí el infante Alfonso y su prima Isabel. �
 
 ## 8. Museo Municipal
 
-Un museo pequeño en una casa de la villa, con arte sacro y pintura de los siglos XVI y XVII. Una sala es para Josefa de Óbidos, pintora profesional en una época en la que muy pocas mujeres podían serlo.
+Un museo pequeño en una casa de la villa, con arte sacro y pintura de los siglos XVI y XVII. Una sala está dedicada a Josefa de Óbidos, pintora profesional en una época en la que muy pocas mujeres podían serlo.
 
 Se ve en media hora y es un buen refugio a mediodía.
 
@@ -83,7 +83,7 @@ Se ve en media hora y es un buen refugio a mediodía.
 
 ## 9. La antigua judería
 
-Por debajo de Santa María las calles se estrechan y desaparecen las tiendas. Aquí estuvo la pequeña judería medieval. Busca la casa de piedra con arcos apuntados, una de las más fotografiadas del pueblo.
+Por debajo de Santa María las calles se estrechan y desaparecen las tiendas. Los documentos antiguos sitúan la judería medieval en torno a la Rua Nova. Ya que estás por estos callejones, busca una casa de piedra con arcos apuntados. Queda muy bien en las fotos, aunque no hemos encontrado ningún documento que la relacione con la judería.
 
 Ven cuando la Rua Direita te canse. Está a dos minutos y parece mucho más lejos.
 
@@ -185,7 +185,7 @@ En la ladera, dentro de las murallas. Se sube desde la Rua do Castelo, en la par
 No. Es Ciudad de la Literatura de la UNESCO desde 2015.
 
 **¿Qué hacer en Óbidos un lunes?**
-Todo menos los museos: murallas, iglesias, librería y callejones.
+Todo menos el Museo Municipal: murallas, iglesias, librería y callejones.
 
 ---
 

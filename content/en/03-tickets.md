@@ -7,11 +7,11 @@ h1: "Óbidos Castle and Walls: Tickets, Prices and Opening Hours"
 
 # Óbidos Castle and Walls: Tickets, Prices and Opening Hours
 
-**Quick answer:** You don't need a ticket for Óbidos. The town, the castle grounds and the wall walk are free, with no ticket office and no set closing time. The inside of Óbidos Castle is a hotel and is not open for sightseeing. You buy a ticket only for events in the castle enclosure: the Chocolate Festival in March, the Medieval Market in July and Vila Natal at Christmas.
+**Quick answer:** You don't need a ticket for Óbidos. The town, the castle grounds and the open sections of the walls are free, with no ticket office and no set closing time. The inside of Óbidos Castle is a hotel and is not open for sightseeing. You buy a ticket only for events in the castle enclosure: the Chocolate Festival in March, the Medieval Market in July and Vila Natal at Christmas.
 
 So the useful question is not "how much?" but "what is open when I get there?" The museum and the main church close for lunch, the museum is shut on Mondays, and a festival can turn a free viewpoint into a ticketed one.
 
-Free entry also means nobody explains anything. If you want the stories behind the gate, the queens and the castle, our [Óbidos audio guide](#audio) costs €9.99 for the whole town and works at any hour, just like the walls.
+There is little explanation on site. For the stories behind the gate, the queens and the castle, our [Óbidos audio guide](#audio) costs €9.99 for the whole town and works at any hour.
 
 ---
 
@@ -20,11 +20,11 @@ Free entry also means nobody explains anything. If you want the stories behind t
 | Place | Price | Opening hours |
 |---|---|---|
 | **The walled town** | Free | Always open |
-| **City walls** | Free | No gates, no ticket office |
+| **City walls** | Free | No gates, no ticket office; single sections can be closed |
 | **Castle grounds and viewpoint** | Free, except during events | Open outside event days |
 | **Castle interior (Pousada)** | Hotel and restaurant guests | – |
 | **Municipal Museum** | No entrance fee published | Tue–Sun 9:30–13:00, 14:00–17:30 |
-| **Abílio de Mattos e Silva Museum** | No entrance fee published | Tue–Sun 9:30–13:00, 14:00–17:30 |
+| **Abílio de Mattos e Silva Museum** | No entrance fee published | 9:30–13:00, 14:00–17:30, closed Monday; sources differ on weekends, so ask first |
 | **Santa Maria church** | Free | Apr–Sep 9:30–12:30, 14:30–19:00; Oct–Mar until 17:00 |
 | **São Tiago bookshop** | Free to look around | Daily from about 10:00 to 19:00 |
 
@@ -39,8 +39,12 @@ Three times a year the enclosure beside the castle becomes a festival ground wit
 | Event | When | Adult | Child |
 |---|---|---|---|
 | **Óbidos Vila Natal** | 27 Nov 2026 – 3 Jan 2027; closed 25 Dec and 1 Jan | €12 | €8 (3–11) |
-| **Chocolate Festival** | March, Fri–Sun; 2027 dates not on the official site yet | €10 (2026) | €8 (4–11, 2026) |
+| **Chocolate Festival** | March, Fri–Sun; 2027 dates not on the official site yet | €10 (2026) | €8 (3–11, 2026) |
 | **Medieval Market** | 15–25 July 2027 | €12 (2026) | €8 (4–11, 2026) |
+
+**Vila Natal** sells timed entry, so pick your hour when you book. It opens at 10:00 and closes at 18:00, 20:00 or 21:00 depending on the day. On 24 and 31 December it closes at 17:00. The gates shut an hour before closing, so the last entry on those two days is at 16:00.
+
+Official pages: [Vila Natal](https://obidosvilanatal.pt/en/hours-and-prices), [Chocolate Festival](https://festivalchocolate.cm-obidos.pt/horarios-e-precos/), [Medieval Market](https://mercadomedievalobidos.pt/horarios-precos/).
 
 For the Medieval Market, people in proper period costume pay less at the local ticket office: €10 instead of €12 in 2026. "Proper" is meant seriously. The rules ban trainers, denim, sunglasses and watches.
 
@@ -54,18 +58,18 @@ Opinions split sharply, and the day of the week seems to decide.
 
 A couple who drove almost 300 km for a **Sunday** visit waited between 40 minutes and two hours for each activity. There was a single entrance, so leaving meant queueing again. They ended up buying chocolate in a supermarket on the way home. Another visitor went on the last day of a March festival, found it packed, and still called it a fairy tale.
 
-Our reading: go on a **Friday**, see everything before you leave the enclosure, and bring water and a hat. The queues are outdoors.
+Going by those accounts, **Friday** looks like the better choice. See everything before you leave the enclosure, and bring water and a hat. The queues are outdoors.
 
 ---
 
 ## Walking the walls: access and safety
 
-The wall is 1,565 metres long and up to 13 metres high. The full circuit takes 45 to 60 minutes.
+The wall is 1,565 metres long and up to 13 metres high. Open sections are free to walk. The full circuit takes 45 to 60 minutes and depends on every section being open that day.
 
 - **By Porta da Vila.** The stairs just inside the main gate. The most used, so the busiest.
 - **Near the castle.** Stairs on both sides of the castle area. A better start if you want only a section.
 
-There is a parapet on the outside. On the inside, above the roofs, there is nothing. The path is uneven and about wide enough for two people to pass with goodwill. One walker with a fear of heights described the first even steps as "a false sense of security". The rough part comes later.
+There is a parapet on the outside. On the inside, above the roofs, there is nothing. The path is uneven and just wide enough for two people to pass if they give each other room. One walker with a fear of heights described the first even steps as "a false sense of security". The rough part comes later.
 
 **Don't go up** with small children, with vertigo, in rain, in strong wind or after several ginjas. If you meet people coming the other way, stop on the parapet side and let them pass.
 
@@ -83,7 +87,7 @@ Visitors who come only "to see the castle" are often disappointed. Those who tre
 
 ## Practical tips
 
-- **Come between 9:30 and 12:30** if you want the museum and Santa Maria open on the same visit.
+- **Come between 9:30 and 12:30, Tuesday to Sunday,** if you want the museum and Santa Maria open on the same visit.
 - **On a Monday,** skip the museum and spend the time on the walls.
 - **Buy event tickets online** before you travel, especially for weekends in December.
 - **Go up at the castle end** if there is a queue at the gate stairs.
@@ -106,7 +110,7 @@ Visitors who come only "to see the castle" are often disappointed. Those who tre
 Nothing. The town, walls and castle grounds are free all year. Only events in the castle enclosure need a ticket.
 
 **Do you have to pay to walk on the walls of Óbidos?**
-No. The walls are free and there is no booking.
+No. The open sections are free and there is no booking.
 
 **What time do the walls of Óbidos close?**
 There are no gates or set hours. Go in daylight: there is no railing on the inner side and you need to see every step.

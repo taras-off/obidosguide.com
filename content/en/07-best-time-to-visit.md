@@ -9,9 +9,9 @@ h1: "Best Time to Visit Óbidos: The Right Month, Day and Hour"
 
 **Quick answer:** The best time to visit Óbidos is a weekday in April, May, June, September or early October, before 10:30 or after 15:00. The hour matters more than the month. Between 11:00 and 14:00 the main street is full almost all year. Avoid weekends in March, late July and December unless you are coming for the festival.
 
-Ask people about Óbidos and you get two different towns. One is a crush of coaches and selfie sticks. The other is white walls, church bells and swallows. They have the same address and are only a few hours apart.
+Ask people about Óbidos and you get two different towns. One is a crush of coaches and selfie sticks. The other is white walls, church bells and swallows. It is the same town, a few hours later.
 
-If you can, plan around the quiet one. Our [Óbidos audio guide](#audio) has no opening hours, so you can walk at 8:30 in the morning or on a June evening, when no group tour is running.
+For the quiet one, come early or late in the day. Our [Óbidos audio guide](#audio) has no opening hours, so you can walk at 8:30 in the morning or on a June evening, when no group tour is running.
 
 ---
 
@@ -20,13 +20,13 @@ If you can, plan around the quiet one. Our [Óbidos audio guide](#audio) has no 
 | Time | What you find |
 |---|---|
 | **Before 9:30** | Empty lanes, closed shops, the best photos of the gate |
-| **9:30–10:30** | Museum and church open, first cafés; still calm |
+| **9:30–10:30** | Church open, museum too (Tue–Sun), first cafés; still calm |
 | **11:00–14:00** | The peak; use the side lanes or have lunch |
-| **15:00–17:00** | Groups thin out, everything is still open |
+| **15:00–17:00** | Groups thin out. The museum is open until 17:30 (Tue–Sun), Santa Maria until 17:00 in winter and 19:00 from April to September |
 | **Last two hours of light** | The best time for the walls and the castle |
-| **After dinner** | Yours, if you are staying |
+| **After dinner** | Quiet streets, if you are staying overnight |
 
-Travellers who stayed overnight describe it the same way at every season. In February one of them met nobody in the street at 19:30. In summer another had a quiet dinner at 19:45, after the coaches had gone. In the morning, at 8:30, the village was "dead", and he meant it kindly.
+Travellers who stayed overnight describe it the same way in every season. In summer one of them had a quiet dinner at 19:45, after the coaches had gone. In the morning, at 8:30, the village was "dead", and he meant it kindly.
 
 ---
 
@@ -50,13 +50,13 @@ The Atlantic is only ten kilometres away. Mornings can be misty and evenings coo
 
 ## Festivals: come for them or avoid them
 
-**Chocolate Festival (March).** Sculptures, chefs and tastings in the castle enclosure, Friday to Sunday. The 2026 edition ran from 6 to 22 March. The 2027 dates were not on the official website when we checked in December. Go on a Friday: visitors on a Sunday reported queues of 40 minutes to two hours.
+**Chocolate Festival (March).** Sculptures, chefs and tastings in the castle enclosure, Friday to Sunday. The 2026 edition ran from 6 to 22 March. The 2027 dates were not on the official website when we checked in December. Go on a Friday if you can: Sundays bring the longest queues.
 
 **Medieval Market (15–25 July 2027).** Knights, jousting, taverns and costumes. More than 150,000 people came in 2026. In 2026 it opened in the late afternoon on weekdays and in the late morning at weekends, so on a weekday morning the town was still fairly normal. A family who came in ordinary clothes wished they had dressed up.
 
 **FÓLIO (7–17 October 2027).** The literary festival. Readers, writers and concerts, less pushing.
 
-**Vila Natal (27 November 2026 – 3 January 2027).** A Christmas village for children in the castle enclosure, with timed tickets. Weekends sell out and the car parks fill.
+**Vila Natal (27 November 2026 – 3 January 2027).** A Christmas village for children in the castle enclosure, with timed tickets. It closes at 17:00 on 24 and 31 December, and all day on 25 December and 1 January. Weekend tickets sell out and the car parks fill. Coming from Lisbon over the holidays? The direct bus doesn't run on 25 and 26 December or 1 January: see [holiday buses](/how-to-get-to-obidos-from-lisbon/).
 
 Prices are on our page about [tickets for Óbidos castle and events](/obidos-castle-walls-tickets/).
 
@@ -64,7 +64,7 @@ Prices are on our page about [tickets for Óbidos castle and events](/obidos-cas
 
 ## Which day of the week?
 
-**Tuesday to Thursday** is best. The museums are open and there are no festival crowds.
+**Tuesday to Thursday** is best. The museum is open, and the Chocolate Festival only runs from Friday to Sunday.
 
 **Monday** is fine if you don't need the museum. Don't expect it to be empty: one visitor on the Monday after the Chocolate Festival still found groups from several continents.
 
@@ -125,7 +125,7 @@ Yes, for the empty streets. Bring shoes with grip and check which restaurants ar
 It takes place in March. In December 2026 the official website had not yet given the 2027 dates.
 
 **Is Óbidos open on Mondays?**
-The town, the walls and the churches are. The museums are closed.
+The town, the walls and the churches are. The Municipal Museum is closed.
 
 ---
 

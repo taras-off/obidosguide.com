@@ -20,8 +20,8 @@ La buena noticia es que el gentío no sale de ahí. Entras en el primer callejó
 | Tienes | Haz esto | Sáltate esto |
 |---|---|---|
 | **1 hora** | Puerta, callejones de la izquierda, Santa María y vuelta por Rua Direita | Muralla y museo |
-| **2 horas** | Además, la librería de São Tiago y la muralla junto al castillo | La vuelta entera |
-| **3–4 horas** | Además, el museo, toda la muralla y la comida | Nada importante |
+| **2 horas** | Además, la librería de São Tiago y la muralla junto al castillo | El museo y la vuelta entera |
+| **3–4 horas** | Además, el museo, un tramo más largo de muralla y la comida | La vuelta entera, salvo que te sobre una hora |
 | **Una tarde y una mañana** | Todo, dos veces y con buena luz | Las horas centrales |
 
 ---
@@ -32,7 +32,7 @@ La buena noticia es que el gentío no sale de ahí. Entras en el primer callejó
 
 **10:00. La puerta.** Mira los azulejos y sigue. Volverás por aquí.
 
-**10:15. Santa María y el museo.** Abiertos los dos y todavía tranquilos. El museo es pequeño: con media hora sobra.
+**10:15. Santa María y el museo.** De martes a domingo están abiertos los dos y todavía tranquilos. El museo es pequeño: con media hora sobra. **Si es lunes,** estará cerrado: quédate más en Santa María y baja a la puerta del este, la Porta do Vale.
 
 **11:00. La parte alta.** São Tiago, el castillo y el mirador. Casi todos los grupos siguen abajo.
 
@@ -40,9 +40,9 @@ La buena noticia es que el gentío no sale de ahí. Entras en el primer callejó
 
 **12:45. Comida en un callejón.** Los restaurantes de la calle principal se llenan antes.
 
-**14:00. Rua Direita, ginja y tiendas.** Ya está todo abierto y te vas cuando quieras.
+**14:00. Rua Direita, ginja y tiendas.** Las tiendas ya están todas abiertas y te vas cuando quieras.
 
-Si llegas por la tarde, dale la vuelta: primero lo de arriba y la calle principal, y la muralla al final, con la mejor luz. Baja antes de que oscurezca.
+Si llegas por la tarde, empieza por la parte alta y recorre un tramo de muralla junto al castillo con la última luz buena. Baja de la muralla antes de que oscurezca y termina por la Rua Direita.
 
 ---
 
@@ -51,9 +51,9 @@ Si llegas por la tarde, dale la vuelta: primero lo de arriba y la calle principa
 Para entrar en Óbidos no hay cola. Se espera en otros sitios:
 
 - **En la escalera de la muralla, junto a la Porta da Vila.** Los que suben se cruzan con los que bajan. Usa la del castillo.
-- **En las ventanas de ginja de la Rua Direita** a mediodía. La siguiente sirve lo mismo y no tiene a nadie delante.
-- **Para comer, entre las 13:00 y las 14:00.** Una familia esperó hora y media la cena. En Portugal la cocina no corre: no te sientes a comer 40 minutos antes del autobús.
-- **En los festivales.** Un domingo del Festival del Chocolate, los visitantes hablaron de 40 minutos a dos horas por actividad.
+- **En los puestos de ginja de la Rua Direita** a mediodía. La siguiente sirve lo mismo y no tiene a nadie delante.
+- **Para comer, entre las 13:00 y las 14:00.** Una familia esperó hora y media a que le sirvieran la cena. No te sientes a comer 40 minutos antes del autobús.
+- **En los festivales,** sobre todo los domingos. Fechas, precios y experiencias, en [entradas a los eventos](/obidos-castle-walls-tickets/).
 - **En el autobús de vuelta,** los fines de semana de verano y los días de evento. Ve con tiempo a la parada.
 
 ---
@@ -108,7 +108,7 @@ Hemos repasado relatos recientes y apuntado lo que más sorprendió a la gente.
 A pie, temprano o tarde, empezando por la parte alta y con la calle principal al final.
 
 **¿Se puede visitar Óbidos sin guía?**
-Sí. Es pequeño y la entrada es libre. Una audioguía te da la historia sin horario fijo.
+Sí. Es pequeño y la entrada es libre. Con una audioguía escuchas la historia a tu ritmo.
 
 **¿Cuántas horas necesito en Óbidos?**
 De tres a cuatro. Dos, si te saltas el museo y la vuelta entera a la muralla.
@@ -120,7 +120,7 @@ A mediodía, sí. Antes de las 10:00 y por la noche es un pueblo tranquilo en un
 Sí, menos la muralla, que no tiene barandilla por dentro.
 
 **¿Se puede entrar en coche?**
-No. Solo pasan vecinos y repartidores. Se aparca fuera; si duermes dentro, pregunta en tu alojamiento cómo llevar las maletas.
+Normalmente no. El acceso está restringido y hace falta un permiso, así que se aparca fuera. Algunos alojamientos pueden gestionarlo: si duermes dentro, pregunta si puedes acercarte en coche con las maletas.
 
 ---
 

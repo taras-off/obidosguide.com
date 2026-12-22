@@ -1,13 +1,13 @@
 ---
 slug: things-to-see-in-obidos
-seo_title: "What to See in Óbidos: 15 Sights Inside the Walls"
+seo_title: "What to See in Óbidos: 15 Sights In and Near the Walls"
 meta: "What to see in Óbidos: Porta da Vila, the walls, Santa Maria, the church bookshop, the swing, the castle and quieter corners, with hours and honest tips."
 h1: "What to See in Óbidos: 15 Sights Worth Your Time"
 ---
 
 # What to See in Óbidos: 15 Sights Worth Your Time
 
-**Quick answer:** The things to see in Óbidos fit inside one ring of walls: the tiled gate of Porta da Vila, the wall walk, the church of Santa Maria, the Municipal Museum, the bookshop in São Tiago church and the castle. With two hours, choose the gate, Santa Maria, the bookshop and a stretch of wall. With four, add the museum, the eastern gate and the viewpoint with the swing.
+**Quick answer:** Almost everything to see in Óbidos fits inside one ring of walls: the tiled gate of Porta da Vila, the wall walk, the church of Santa Maria, the Municipal Museum, the bookshop in São Tiago church and the castle. With two hours, choose the gate, Santa Maria, the bookshop and a stretch of wall. With four, add the museum, the eastern gate and the viewpoint with the swing.
 
 The list below runs roughly from the lower gate up to the castle. It is a list of places, not a route. The town is so compact that you will pass most of them twice.
 
@@ -25,7 +25,7 @@ Before you go through the gate, turn round. The long line of arches beside the c
 
 ## 2. Porta da Vila
 
-The main gate is a passage with a bend in it, so nobody could charge straight through. Look up: there is a balcony chapel covered in blue-and-white tiles from the 18th century and a painted ceiling above it.
+The main gate is a passage with a sharp bend in the middle. Look up: there is a balcony chapel covered in blue-and-white tiles from the 18th century and a painted ceiling above it.
 
 It is also where everybody stops. At midday you will be photographing other people's phones. Before 9:30 it is yours.
 
@@ -33,7 +33,7 @@ It is also where everybody stops. At midday you will be photographing other peop
 
 ## 3. The town walls
 
-The ring is 1,565 metres long and in places 13 metres high. The full walk takes 45 to 60 minutes. You look down into gardens, over the roofs and, on the outer side, across vineyards and fields.
+The ring is 1,565 metres long and in places 13 metres high. The full walk takes 45 to 60 minutes when every section is open. You look down into gardens, over the roofs and, on the outer side, across vineyards and fields.
 
 **Read this first:** there is no railing on the inner side, the stones are uneven, and people walk in both directions. One visitor's summary was: "You have to trust that nobody will push you." It is wonderful, and it is not for everyone. Access points and safety advice are on our page about [the castle and walls](/obidos-castle-walls-tickets/).
 
@@ -41,7 +41,7 @@ The ring is 1,565 metres long and in places 13 metres high. The full walk takes 
 
 ## 4. Rua Direita
 
-The name means "straight street", and it is almost true. It has led from the gate to the castle for centuries. Today it is lined with ginja windows, ceramics, chocolate and cork.
+The street is not straight, and the name doesn't say it is. According to the municipality's local-history project, *direita* comes from *direta*: the direct way from the main gate to the castle. Today it is lined with ginja stalls and shops selling ceramics, chocolate and cork.
 
 See it early for the houses, with their blue and yellow stripes, and late for the shops. In between, use the lanes.
 
@@ -63,7 +63,7 @@ The only real square inside the walls, a few steps below the main street. The st
 
 ## 7. Santa Maria Church
 
-The main church of Óbidos. The walls are covered in 17th-century tiles, the ceiling is painted, and to the right of the altar are paintings by Josefa de Óbidos.
+The main church of Óbidos. The nave is covered in Baroque tiles from the end of the 17th century, with later 18th-century panels by the entrance. The ceiling is painted, and to the right of the altar are paintings by Josefa de Óbidos.
 
 On 15 August 1441, Prince Afonso married his cousin Isabel here. He was ten and she was eight. He later became King Afonso V.
 
@@ -73,7 +73,7 @@ On 15 August 1441, Prince Afonso married his cousin Isabel here. He was ten and 
 
 ## 8. Municipal Museum
 
-A small townhouse museum with sacred art and paintings from the 16th and 17th centuries. One room belongs to Josefa de Óbidos, who worked as a professional painter at a time when very few women could.
+A small townhouse museum with sacred art and paintings from the 16th and 17th centuries. One room is devoted to Josefa de Óbidos, who worked as a professional painter at a time when very few women could.
 
 It rarely takes more than half an hour. It is also a good place to escape the noon crowd.
 
@@ -83,7 +83,7 @@ It rarely takes more than half an hour. It is also a good place to escape the no
 
 ## 9. The old Jewish quarter
 
-Below Santa Maria, the lanes get narrower and the shops disappear. This was the small Jewish quarter of medieval Óbidos. Look for the stone house with pointed arches, one of the most photographed buildings in the town.
+Below Santa Maria, the lanes get narrower and the shops disappear. Old records place the town's medieval Jewish quarter around Rua Nova. While you are in these lanes, look for a stone house with pointed arches. It makes a fine photo, although we found no document linking it to the quarter.
 
 Come here when Rua Direita gets too much. It is a two-minute walk and feels much further.
 
@@ -185,7 +185,7 @@ On the slope inside the walls, reached from Rua do Castelo near the upper town.
 No. It is a UNESCO Creative City of Literature, a title it received in 2015.
 
 **What is there to do in Óbidos on a Monday?**
-Everything except the museums: the walls, the churches, the bookshop and the lanes.
+Everything except the Municipal Museum: the walls, the churches, the bookshop and the lanes.
 
 ---
 

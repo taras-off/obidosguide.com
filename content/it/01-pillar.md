@@ -7,9 +7,9 @@ h1: "Óbidos, Portogallo: guida completa per visitarla da soli"
 
 # Óbidos, Portogallo: guida completa per visitarla da soli
 
-**In breve:** Óbidos è una cittadina murata a un’ora a nord di Lisbona. Il borgo, l’esterno del castello e il cammino sulle mura sono gratis, senza biglietteria né orario di chiusura. L’autobus diretto da Campo Grande, a Lisbona, costa 9,45 €. Calcola tre o quattro ore, arriva prima delle 10:30 o dopo le 15:00 e metti scarpe che tengono: sulle mura, dal lato interno, non c’è parapetto.
+**In breve:** Óbidos è una cittadina murata a un’ora a nord di Lisbona. Il borgo, l’esterno del castello e i tratti aperti delle mura sono gratis, senza biglietteria né orario di chiusura. L’autobus diretto da Campo Grande, a Lisbona, costa 9,45 €. Calcola tre o quattro ore, arriva prima delle 10:30 o dopo le 15:00 e indossa scarpe con una suola che faccia presa: sulle mura, dal lato interno, non c’è parapetto.
 
-Per circa seicento anni questa cittadina è stata delle regine del Portogallo. Alla lettera: loro le rendite, loro i conti delle chiese e dell’acquedotto. Oggi quasi tutti ne vedono una strada sola. Passano la porta, bevono un liquore di amarene in un bicchierino di cioccolato, fotografano il castello e tornano al pullman.
+Per circa seicento anni questa cittadina è stata delle regine del Portogallo. Alla lettera: loro le rendite, loro i conti delle chiese e dell’acquedotto. Oggi quasi tutti ne vedono una strada sola. Varcano la porta, bevono un liquore di amarene in un bicchierino di cioccolato, fotografano il castello e tornano al pullman.
 
 Questa guida è per chi vuole il resto: cosa merita il tuo tempo, cosa si paga, quando arrivano e se ne vanno i gruppi e come venire da Lisbona senza tour. Se vuoi anche le storie, la nostra [passeggiata con audioguida a Óbidos](#audio) parte dall’acquedotto e dalla porta principale e finisce accanto al castello: 25 tappe, mappa offline e circa un’ora di audio che avvii tu.
 
@@ -21,7 +21,7 @@ Questa guida è per chi vuole il resto: cosa merita il tuo tempo, cosa si paga, 
 |---|---|
 | **Dove** | Portogallo centrale, circa 80 km a nord di Lisbona e 10 km dall’Atlantico |
 | **Ingresso nel borgo** | Gratis, giorno e notte |
-| **Mura** | Gratis; 1.565 m di lunghezza, fino a 13 m di altezza; 45–60 minuti per il giro intero |
+| **Mura** | Gratis. 1.565 m di lunghezza, fino a 13 m di altezza. Il giro intero richiede 45–60 minuti se tutti i tratti sono aperti |
 | **Castello** | Gratis all’esterno; dentro è un hotel, la Pousada |
 | **Museo Municipale** | Mar–dom 9:30–13:00 e 14:00–17:30; chiuso il lunedì |
 | **Tempo necessario** | 3–4 ore; meglio ancora con una notte |
@@ -87,13 +87,13 @@ All’ingresso non c’è nemmeno qualcuno che ti dia un dépliant. Le pietre so
 
 ## Quanto tempo serve
 
-**Tre o quattro ore** vanno bene per quasi tutti: strada principale, due o tre interni, una parte delle mura e il pranzo.
+**Tre o quattro ore** vanno bene per quasi tutti: strada principale, due o tre interni, una parte delle mura e il pranzo. Il giro completo delle mura è un extra: aggiungi un’ora.
 
 | La tua visita | Tempo | Cosa ci sta |
 |---|---|---|
 | **Sosta in pullman** | 60–90 min | Porta, Rua Direita e una ginja |
 | **Visita breve** | 2 ore | In più Santa Maria, libreria e un tratto di mura |
-| **Mezza giornata** | 3–4 ore | In più museo, giro intero delle mura e pranzo |
+| **Mezza giornata** | 3–4 ore | In più museo (non di lunedì), un tratto più lungo di mura e pranzo |
 | **Una notte** | Sera e mattina | Il borgo vuoto, tramonto e alba |
 
 Se la tua gita da Lisbona comprende anche Nazaré, Batalha e Fátima, qui avrai circa un’ora. Basta perché Óbidos ti piaccia, non per vederla.
@@ -163,7 +163,7 @@ Orari, ritorno e parcheggi sono nella pagina su [come andare da Lisbona a Óbido
 - **Lascia Rua Direita.** Basta un vicolo a sinistra o a destra per seminare la folla.
 - **Prima bevi la ginja, poi mangia il bicchierino.** In fondo può esserci un’amarena con il nocciolo.
 - **L’anno sulle scatolette di sardine non è un’annata.** È un’idea regalo per un compleanno.
-- **Fotografa l’orario del ritorno.** A metà giornata c’è circa un autobus all’ora per Lisbona.
+- **Fotografa l’orario del ritorno.** A metà giornata c’è circa un autobus all’ora per Lisbona. Il 25 e il 26 dicembre 2026 e il 1° gennaio 2027 non ce n’è nessuno.
 
 ---
 
@@ -183,7 +183,7 @@ Orari, ritorno e parcheggi sono nella pagina su [come andare da Lisbona a Óbido
 Sì, soprattutto se arrivi presto o resti fino a tardi. In pochi posti del Portogallo puoi girare intorno a un’intera cittadina camminando sulle sue mura medievali, e gratis.
 
 **L’ingresso a Óbidos è gratuito?**
-Sì. Borgo, mura e spazi esterni del castello sono gratis. Il biglietto serve solo per gli eventi nell’area del castello, come il Mercato Medievale o Vila Natal.
+Sì. Il borgo, gli spazi esterni del castello e i tratti aperti delle mura sono gratis. Il biglietto serve solo per gli eventi nell’area del castello, come il Mercato Medievale o Vila Natal.
 
 **Si può entrare nel castello di Óbidos?**
 Solo come cliente dell’hotel o del ristorante. Torri, zona del cortile e panorama sono per tutti.

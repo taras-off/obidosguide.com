@@ -7,11 +7,11 @@ h1: "Castello e mura di Óbidos: biglietti, prezzi e orari"
 
 # Castello e mura di Óbidos: biglietti, prezzi e orari
 
-**In breve:** per Óbidos non serve un biglietto. Il borgo, l’esterno del castello e le mura sono gratis, senza biglietteria né orario di chiusura. L’interno del castello è un hotel e non si visita. Paghi solo gli eventi nell’area del castello: Festival del Cioccolato a marzo, Mercato Medievale a luglio e Vila Natal a Natale.
+**In breve:** per Óbidos non serve un biglietto. Il borgo, l’esterno del castello e i tratti aperti delle mura sono gratis, senza biglietteria né orario di chiusura. L’interno del castello è un hotel e non si visita. Paghi solo gli eventi nell’area del castello: Festival del Cioccolato a marzo, Mercato Medievale a luglio e Vila Natal a Natale.
 
-La domanda utile quindi non è quanto costa, ma che cosa sarà aperto quando arrivi. Il museo e la chiesa principale chiudono a pranzo, il museo riposa il lunedì e un festival può trasformare un belvedere gratuito in uno a pagamento.
+La domanda utile quindi non è quanto costa, ma che cosa sarà aperto quando arrivi. Il museo e la chiesa principale chiudono a pranzo, il museo è chiuso il lunedì e un festival può trasformare un belvedere gratuito in uno a pagamento.
 
-Gratis vuol dire anche che nessuno ti spiega niente. Se vuoi le storie della porta, delle regine e del castello, la nostra [audioguida di Óbidos](#audio) costa 9,99 € per tutto il borgo e funziona a qualsiasi ora, proprio come le mura.
+Sul posto le spiegazioni sono poche. Se vuoi le storie della porta, delle regine e del castello, la nostra [audioguida di Óbidos](#audio) costa 9,99 € per tutto il borgo e funziona a qualsiasi ora.
 
 ---
 
@@ -20,11 +20,11 @@ Gratis vuol dire anche che nessuno ti spiega niente. Se vuoi le storie della por
 | Luogo | Prezzo | Orari |
 |---|---|---|
 | **Il borgo murato** | Gratis | Sempre aperto |
-| **Le mura** | Gratis | Nessun cancello, nessuna biglietteria |
+| **Le mura** | Gratis | Nessun cancello, nessuna biglietteria; qualche tratto può essere chiuso |
 | **Esterno del castello e belvedere** | Gratis, tranne durante gli eventi | Aperti nei giorni senza eventi |
 | **Interno del castello (Pousada)** | Clienti di hotel e ristorante | – |
 | **Museo Municipale** | Nessuna tariffa pubblicata | Mar–dom 9:30–13:00, 14:00–17:30 |
-| **Museo Abílio de Mattos e Silva** | Nessuna tariffa pubblicata | Mar–dom 9:30–13:00, 14:00–17:30 |
+| **Museo Abílio de Mattos e Silva** | Nessuna tariffa pubblicata | 9:30–13:00, 14:00–17:30, chiuso il lunedì; sul weekend le fonti non concordano, meglio chiedere prima |
 | **Chiesa di Santa Maria** | Gratis | Apr–set 9:30–12:30, 14:30–19:00; ott–mar fino alle 17:00 |
 | **Libreria São Tiago** | Ingresso libero | Ogni giorno, circa 10:00–19:00 |
 
@@ -39,8 +39,12 @@ Tre volte l’anno l’area accanto al castello diventa un recinto con bigliette
 | Evento | Quando | Adulti | Bambini |
 |---|---|---|---|
 | **Óbidos Vila Natal** | 27 nov 2026 – 3 gen 2027; chiuso il 25 dic e il 1° gen | 12 € | 8 € (3–11) |
-| **Festival del Cioccolato** | Marzo, ven–dom; date 2027 non ancora sul sito ufficiale | 10 € (2026) | 8 € (4–11, 2026) |
+| **Festival del Cioccolato** | Marzo, ven–dom; date 2027 non ancora sul sito ufficiale | 10 € (2026) | 8 € (3–11, 2026) |
 | **Mercato Medievale** | 15–25 luglio 2027 | 12 € (2026) | 8 € (4–11, 2026) |
+
+**Vila Natal** vende biglietti con orario d’ingresso: lo scegli quando compri. Apre alle 10:00 e chiude alle 18:00, alle 20:00 o alle 21:00 a seconda del giorno. Il 24 e il 31 dicembre chiude alle 17:00. Gli ingressi chiudono un’ora prima, quindi in quei due giorni l’ultima entrata è alle 16:00.
+
+Pagine ufficiali: [Vila Natal](https://obidosvilanatal.pt/en/hours-and-prices), [Festival del Cioccolato](https://festivalchocolate.cm-obidos.pt/horarios-e-precos/), [Mercato Medievale](https://mercadomedievalobidos.pt/horarios-precos/).
 
 Al Mercato Medievale chi indossa un vero costume d’epoca paga meno alla biglietteria: 10 € invece di 12 € nel 2026. «Vero» va preso sul serio: il regolamento vieta scarpe da ginnastica, jeans, occhiali da sole e orologi.
 
@@ -50,22 +54,22 @@ Al Mercato Medievale chi indossa un vero costume d’epoca paga meno alla biglie
 
 ## Il Festival del Cioccolato vale il biglietto?
 
-I pareri sono molto diversi, e a decidere sembra essere il giorno.
+Le esperienze cambiano molto a seconda del giorno della visita.
 
 Una coppia, dopo quasi 300 km d’auto per andarci di **domenica**, ha aspettato da 40 minuti a due ore per ogni attività. C’era un solo ingresso, quindi uscire voleva dire rifare la coda. Alla fine hanno comprato il cioccolato in un supermercato sulla via di casa. Un’altra visitatrice è andata l’ultimo giorno di un festival di marzo, l’ha trovato strapieno e lo ha definito comunque una fiaba.
 
-La nostra conclusione: vai di **venerdì**, vedi tutto prima di uscire dal recinto e porta acqua e cappello. Le code sono all’aperto.
+Da questi racconti, il **venerdì** sembra la scelta migliore. Vedi tutto prima di uscire dal recinto e porta acqua e cappello. Le code sono all’aperto.
 
 ---
 
 ## Salire sulle mura: accessi e sicurezza
 
-Le mura sono lunghe 1.565 metri e alte fino a 13. Il giro completo richiede da 45 a 60 minuti.
+Le mura sono lunghe 1.565 metri e alte fino a 13. I tratti aperti si percorrono gratis. Il giro completo richiede da 45 a 60 minuti e dipende dal fatto che quel giorno siano aperti tutti.
 
 - **Da Porta da Vila.** La scala è subito dopo la porta principale. È la più usata, quindi la più piena.
 - **Dal castello.** Ci sono scale sui due lati. Meglio se vuoi fare solo un tratto.
 
-All’esterno ci sono i merli. All’interno, sopra i tetti, niente. Il fondo è irregolare e in due si passa con un po’ di buona volontà. Una persona che soffre di vertigini ha detto che i primi gradini, così regolari, danno «un falso senso di sicurezza». Il difficile viene dopo.
+All’esterno ci sono i merli. All’interno, sopra i tetti, niente. Il fondo è irregolare e per incrociarsi bisogna farsi spazio. Una persona che soffre di vertigini ha detto che i primi gradini, così regolari, danno «un falso senso di sicurezza». Il difficile viene dopo.
 
 **Non salire** con bambini piccoli, se soffri di vertigini, con la pioggia, con vento forte o dopo diverse ginje. Se incroci qualcuno, fermati dal lato dei merli e lascialo passare.
 
@@ -83,7 +87,7 @@ Chi viene solo «per visitare il castello» spesso resta deluso. Chi lo prende c
 
 ## Consigli pratici
 
-- **Vieni tra le 9:30 e le 12:30** se vuoi trovare aperti sia il museo sia Santa Maria.
+- **Vieni tra le 9:30 e le 12:30, da martedì a domenica,** se vuoi trovare aperti sia il museo sia Santa Maria.
 - **Di lunedì** lascia perdere il museo e dedica il tempo alle mura.
 - **Compra online i biglietti degli eventi,** soprattutto per i weekend di dicembre.
 - **Sali dal castello** se alla scala della porta c’è coda.
@@ -106,7 +110,7 @@ Chi viene solo «per visitare il castello» spesso resta deluso. Chi lo prende c
 Niente. Borgo, mura ed esterno del castello sono gratis tutto l’anno. Si pagano solo gli eventi nell’area del castello.
 
 **Si paga per camminare sulle mura di Óbidos?**
-No. Sono gratis e non si prenotano.
+No. I tratti aperti sono gratis e non si prenotano.
 
 **A che ora chiudono le mura?**
 Non ci sono cancelli né orari. Sali con la luce: dal lato interno non c’è parapetto e devi vedere ogni gradino.

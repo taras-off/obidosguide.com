@@ -7,7 +7,7 @@ h1: "Óbidos in Portugal: der komplette Guide für Ihren Besuch auf eigene Faust
 
 # Óbidos in Portugal: der komplette Guide für Ihren Besuch auf eigene Faust
 
-**Kurz gesagt:** Óbidos ist eine kleine ummauerte Stadt, eine Stunde nördlich von Lissabon. Die Stadt, das Gelände um die Burg und der Weg auf der Mauer kosten nichts, es gibt weder Kasse noch Schließzeit. Der direkte Bus ab Campo Grande in Lissabon kostet 9,45 €. Planen Sie drei bis vier Stunden, kommen Sie vor 10:30 oder nach 15:00 Uhr und tragen Sie griffige Schuhe: Auf der Mauer fehlt zur Stadtseite das Geländer.
+**Kurz gesagt:** Óbidos ist eine kleine ummauerte Stadt, eine Stunde nördlich von Lissabon. Die Stadt, das Gelände um die Burg und die offenen Abschnitte der Mauer kosten nichts, es gibt weder Kasse noch Schließzeit. Der direkte Bus ab Campo Grande in Lissabon kostet 9,45 €. Planen Sie drei bis vier Stunden, kommen Sie vor 10:30 oder nach 15:00 Uhr und tragen Sie griffige Schuhe: Auf der Mauer fehlt zur Stadtseite das Geländer.
 
 Rund sechshundert Jahre lang gehörte die Stadt den Königinnen von Portugal. Das ist wörtlich gemeint: Sie bekamen die Einnahmen und zahlten für Kirchen und Aquädukt. Heute sehen die meisten Besucher genau eine Straße. Sie gehen durchs Tor, trinken Kirschlikör aus einem Schokobecher, fotografieren die Burg und steigen wieder in den Bus.
 
@@ -21,7 +21,7 @@ Dieser Guide ist für alle, die mehr sehen möchten. Sie erfahren, was sich lohn
 |---|---|
 | **Lage** | Mittelportugal, rund 80 km nördlich von Lissabon, 10 km vom Atlantik |
 | **Eintritt in die Stadt** | Frei, Tag und Nacht |
-| **Stadtmauer** | Frei; 1.565 m lang, bis zu 13 m hoch; 45–60 Minuten für die ganze Runde |
+| **Stadtmauer** | Frei. 1.565 m lang, bis zu 13 m hoch. Die ganze Runde dauert 45–60 Minuten, wenn alle Abschnitte offen sind |
 | **Burg** | Von außen frei; innen ein Hotel, die Pousada |
 | **Stadtmuseum** | Di–So 9:30–13:00 und 14:00–17:30; montags zu |
 | **Zeitbedarf** | 3–4 Stunden; am schönsten mit Übernachtung |
@@ -87,13 +87,13 @@ Am Eingang drückt Ihnen allerdings auch niemand ein Faltblatt in die Hand. Die 
 
 ## Wie viel Zeit Sie brauchen
 
-**Drei bis vier Stunden** passen für die meisten: Hauptstraße, zwei oder drei Innenräume, ein Teil der Mauer und Mittagessen.
+**Drei bis vier Stunden** passen für die meisten: Hauptstraße, zwei oder drei Innenräume, ein Teil der Mauer und Mittagessen. Die ganze Mauerrunde kommt extra dazu: Rechnen Sie eine Stunde mehr.
 
 | Ihr Besuch | Zeit | Das passt hinein |
 |---|---|---|
 | **Busstopp** | 60–90 Min. | Tor, Rua Direita, eine Ginja |
 | **Kurzbesuch** | 2 Stunden | Dazu Santa Maria, Buchhandlung und ein Stück Mauer |
-| **Halber Tag** | 3–4 Stunden | Dazu Museum, ganze Mauer und Mittagessen |
+| **Halber Tag** | 3–4 Stunden | Dazu Museum (nicht montags), ein längeres Stück Mauer und Mittagessen |
 | **Mit Übernachtung** | Abend und Morgen | Leere Gassen, Abend- und Morgenlicht |
 
 Stehen auf Ihrem Tagesausflug auch Nazaré, Batalha und Fátima, bleibt hier etwa eine Stunde. Das reicht, um Óbidos zu mögen, nicht um es zu sehen.
@@ -163,7 +163,7 @@ Fahrplan, Rückfahrt und Parken finden Sie unter [Von Lissabon nach Óbidos](/ho
 - **Verlassen Sie die Rua Direita.** Eine Gasse weiter ist die Menge weg.
 - **Erst die Ginja trinken, dann den Becher essen.** Unten liegt manchmal eine Kirsche mit Kern.
 - **Die Jahreszahl auf Sardinendosen ist kein Jahrgang,** sondern eine Idee fürs Geburtstagsgeschenk.
-- **Fotografieren Sie den Fahrplan für die Rückfahrt.** Mittags fährt ungefähr jede Stunde ein Bus nach Lissabon.
+- **Fotografieren Sie den Fahrplan für die Rückfahrt.** Mittags fährt ungefähr jede Stunde ein Bus nach Lissabon. Am 25. und 26. Dezember 2026 und am 1. Januar 2027 fährt keiner.
 
 ---
 
@@ -183,7 +183,7 @@ Fahrplan, Rückfahrt und Parken finden Sie unter [Von Lissabon nach Óbidos](/ho
 Ja, besonders früh oder spät am Tag. An wenigen Orten in Portugal können Sie eine ganze Stadt auf ihrer mittelalterlichen Mauer umrunden, noch dazu kostenlos.
 
 **Kostet Óbidos Eintritt?**
-Nein. Stadt, Mauer und Burggelände sind frei. Tickets brauchen Sie nur für Feste an der Burg, etwa den Mittelaltermarkt oder Vila Natal.
+Nein. Stadt, Burggelände und die offenen Abschnitte der Mauer sind frei. Tickets brauchen Sie nur für Feste an der Burg, etwa den Mittelaltermarkt oder Vila Natal.
 
 **Kann man die Burg von Óbidos besichtigen?**
 Innen nur als Gast des Hotels oder Restaurants. Türme, Hofbereich und Aussicht stehen allen offen.

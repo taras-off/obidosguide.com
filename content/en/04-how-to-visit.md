@@ -20,8 +20,8 @@ The good news is that the crowd stays on one street. Turn into the first side la
 | You have | Do this | Skip this |
 |---|---|---|
 | **1 hour** | Gate, lanes on the left, Santa Maria, Rua Direita back | Walls, museum |
-| **2 hours** | Add the São Tiago bookshop and the wall by the castle | The full circuit |
-| **3–4 hours** | Add the museum, the full walls and lunch | Nothing important |
+| **2 hours** | Add the São Tiago bookshop and the wall by the castle | Museum, full circuit |
+| **3–4 hours** | Add the museum, a longer stretch of wall and lunch | The full circuit, unless you have an extra hour |
 | **An evening and a morning** | Everything, twice, in good light | The midday hours |
 
 ---
@@ -32,7 +32,7 @@ The good news is that the crowd stays on one street. Turn into the first side la
 
 **10:00. The gate.** Look at the tiles, then walk through quickly. You will come back this way.
 
-**10:15. Santa Maria and the museum.** Both are open and still calm. The museum is tiny; half an hour is plenty.
+**10:15. Santa Maria and the museum.** Both are open from Tuesday to Sunday and still calm. The museum is tiny, so half an hour is plenty. **On a Monday** it is closed: stay longer in Santa Maria and walk down to the eastern gate, Porta do Vale.
 
 **11:00. The upper town.** São Tiago, the castle, the viewpoint. Most groups are still down on Rua Direita.
 
@@ -40,20 +40,20 @@ The good news is that the crowd stays on one street. Turn into the first side la
 
 **12:45. Lunch in a side lane.** The restaurants on the main street fill first.
 
-**14:00. Rua Direita, ginja and shops.** Now everything is open, and you can leave when you like.
+**14:00. Rua Direita, ginja and shops.** The shops are all open by now, and you can leave when you like.
 
-If you arrive in the afternoon, turn it round: main street last, walls at the end of the day when the light is best. Leave time to come down before dark.
+If you arrive in the afternoon, start with the upper town, then walk a stretch of wall by the castle in the last good light. Come down off the wall before dark and finish along Rua Direita.
 
 ---
 
 ## Where people queue
 
-There is no entrance queue in Óbidos. The waiting happens elsewhere:
+There is no queue to enter Óbidos. You'll find queues in a few other places:
 
 - **On the stairs to the walls by Porta da Vila.** People going up meet people coming down. Use the castle end.
-- **At the ginja windows on Rua Direita** around midday. The next one has the same drink and nobody in front of it.
-- **For lunch between 13:00 and 14:00.** One family waited an hour and a half for their food at dinner. Portuguese kitchens don't rush, so don't plan a meal 40 minutes before your bus.
-- **At the festivals.** On a Sunday at the Chocolate Festival, visitors reported 40 minutes to two hours per activity.
+- **At the ginja stalls on Rua Direita** around midday. The next one has the same drink and nobody in front of it.
+- **For lunch between 13:00 and 14:00.** One family waited an hour and a half for their food at dinner. Don't plan a meal 40 minutes before your bus.
+- **At the festivals,** above all on Sundays. Dates, prices and what visitors found are under [event tickets](/obidos-castle-walls-tickets/).
 - **For the bus back** on summer weekends and event days. Be at the stop early.
 
 ---
@@ -120,7 +120,7 @@ At midday, yes. Before 10:00 and in the evening it is a quiet hill town.
 Yes, except for the walls, which have no railing on the inner side.
 
 **Can you drive into Óbidos?**
-No. Only residents and deliveries may enter. Visitors park outside the walls; if you are staying inside, ask your host how to bring your bags in.
+Normally not. Access inside the walls is restricted and needs a permit, so visitors park outside. Some accommodation can arrange permits: if you are staying inside, ask your host whether you can drive up with your bags.
 
 ---
 

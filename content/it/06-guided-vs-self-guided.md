@@ -9,7 +9,7 @@ h1: "Tour di Óbidos: con guida, in gita o da soli?"
 
 **In breve:** ci sono tre modi di fare un tour di Óbidos. La gita da Lisbona è comoda per vedere più posti, ma qui ti lascia circa un’ora. Una guida locale risponde alle tue domande per circa due ore. Un’audioguida costa 9,99 €, parte quando vuoi e non ti mette fretta. Se vieni soprattutto per Óbidos, prendi l’autobus e scegli tra audioguida e guida locale.
 
-Noi facciamo audioguide, quindi leggi questa pagina sapendolo. L’abbiamo scritta come lo spiegheremmo a un amico, compresi i casi in cui una gita o una guida locale ti conviene di più.
+TouringBee vende una propria audioguida di Óbidos, è giusto che tu lo sappia. Abbiamo scritto questa pagina come lo spiegheremmo a un amico, compresi i casi in cui una gita o una guida locale ti conviene di più.
 
 Se sai già che vuoi andare da solo, ecco la nostra: la [passeggiata con audioguida a Óbidos](#audio), con 25 tappe, mappa offline e circa un’ora di storie in italiano.
 
@@ -20,7 +20,7 @@ Se sai già che vuoi andare da solo, ecco la nostra: la [passeggiata con audiogu
 | | Gita da Lisbona | Guida locale | Audioguida TouringBee |
 |---|---|---|---|
 | **Tempo a Óbidos** | Circa 1 ora | Circa 2 ore | Quanto vuoi |
-| **Prezzo** | Circa 30–40 € a persona | Circa 25–35 € a persona | 9,99 € |
+| **Prezzo** | Circa 30–40 € a persona | Circa 25–35 € a persona | 9,99 € per telefono |
 | **Trasporto** | Incluso | Non incluso | Non incluso; autobus 9,45 € a tratta |
 | **Partenza** | Fissa, la mattina presto | Fissa o su richiesta | A qualsiasi ora |
 | **Domande** | Sì, se il gruppo è piccolo | Sì | No |
@@ -28,7 +28,7 @@ Se sai già che vuoi andare da solo, ecco la nostra: la [passeggiata con audiogu
 | **Mattina presto o sera** | No | Di rado | Sì |
 | **Lingue** | Spesso più d’una insieme | Di solito portoghese, inglese, spagnolo | Italiano, inglese, spagnolo, tedesco |
 
-*Prezzi visti a dicembre 2026. Cambiano con la stagione.*
+*I prezzi dei tour sono esempi da offerte viste a dicembre 2026, non tariffe fisse. Cambiano con la stagione.*
 
 ---
 
@@ -40,7 +40,7 @@ Il prezzo vero però è il tempo. Con quattro fermate, Óbidos è una foto, una 
 
 Prima di prenotare controlla **quanto ci si ferma a Óbidos** (alcuni indicano i minuti), **in quante lingue** la guida ripete tutto e **dove si pranza**.
 
-Puoi confrontare le [gite che includono Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) e filtrare per dimensione del gruppo.
+Puoi confrontare le [gite che includono Óbidos](https://www.getyourguide.com/obidos-l675/?partner_id=0M4BUCG&utm_medium=travel_agent) e filtrare per dimensione del gruppo. Controlla anche la città di partenza: alcune partono da Porto.
 
 ---
 
@@ -56,11 +56,13 @@ Alcune guide propongono anche passeggiate a offerta libera. Una famiglia che ne 
 
 ## Quando conviene andare da soli
 
-- **Vuoi le 9:00 o le 19:00.** Sono le ore migliori e quasi nessun tour parte allora.
+- **Preferisci partire alle 9:00 o alle 19:00.** Sono le ore migliori e quasi nessun tour parte allora.
 - **Non vuoi stare in gruppo** in una strada stretta e piena.
-- **Vuoi fare pause.** Pranzo, libreria, mezz’ora sulle mura. La storia aspetta.
+- **Ti piace fare pause.** Pranzo, libreria, mezz’ora sulle mura. La storia aspetta.
 - **Resti a dormire.** Metà la sera e metà la mattina.
 - **Vieni in auto** e non puoi promettere a nessuno un’ora d’arrivo.
+
+Puoi anche girare Óbidos senza alcuna guida. Non costa nulla, orientarsi è facile e la parte pratica è in [cosa vedere](/things-to-see-in-obidos/) e [come organizzare la visita](/how-to-visit-obidos/). Ti perdi le storie, perché i cartelli sono pochi.
 
 ---
 
@@ -76,6 +78,7 @@ Per due adulti da Lisbona:
 
 | | Trasporto | Tour | Totale |
 |---|---|---|---|
+| **Solo autobus, senza guida** | 37,80 € | – | 37,80 € |
 | **Autobus + audioguida su un telefono** | 37,80 € | 9,99 € | circa 48 € |
 | **Autobus + visita di gruppo** | 37,80 € | circa 50–70 € | circa 88–108 € |
 | **Gita** | inclusa | circa 60–80 € | circa 60–80 € |

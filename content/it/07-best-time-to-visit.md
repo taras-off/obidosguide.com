@@ -11,7 +11,7 @@ h1: "Quando andare a Óbidos: il mese, il giorno e l’ora migliori"
 
 Chiedi di Óbidos e ti racconteranno due posti. Uno è fatto di pullman e bastoni per selfie. L’altro di muri bianchi, campane e rondini. L’indirizzo è lo stesso, li separano poche ore.
 
-Organizzati per quello tranquillo. La nostra [audioguida di Óbidos](#audio) non ha orari: puoi camminare alle 8:30 del mattino o in una sera di giugno, quando non gira più nessun gruppo.
+Se cerchi quello tranquillo, vieni presto o nel tardo pomeriggio. La nostra [audioguida di Óbidos](#audio) non ha orari: puoi camminare alle 8:30 del mattino o in una sera di giugno, quando non gira più nessun gruppo.
 
 ---
 
@@ -20,13 +20,13 @@ Organizzati per quello tranquillo. La nostra [audioguida di Óbidos](#audio) non
 | Ora | Che cosa trovi |
 |---|---|
 | **Prima delle 9:30** | Vicoli vuoti, negozi chiusi, le foto migliori della porta |
-| **9:30–10:30** | Museo e chiesa aperti, primi bar, ancora calma |
+| **9:30–10:30** | Chiesa aperta, anche il museo (mar–dom), primi bar, ancora calma |
 | **11:00–14:00** | Il picco; vicoli o pranzo |
-| **15:00–17:00** | I gruppi ripartono, tutto è ancora aperto |
+| **15:00–17:00** | I gruppi ripartono. Il museo è aperto fino alle 17:30 (mar–dom), Santa Maria fino alle 17:00 in inverno e alle 19:00 da aprile a settembre |
 | **Ultime due ore di luce** | Il meglio per mura e castello |
-| **Dopo cena** | Tutta tua, se dormi qui |
+| **Dopo cena** | Vicoli tranquilli, se dormi qui |
 
-Chi è rimasto a dormire racconta la stessa cosa in ogni stagione. A febbraio uno non ha visto nessuno per strada alle 19:30. D’estate un altro ha cenato in pace alle 19:45, quando i pullman erano già andati. E alle 8:30 del mattino il borgo era «morto», detto con affetto.
+Chi è rimasto a dormire racconta la stessa cosa in ogni stagione. D’estate uno ha cenato in pace alle 19:45, quando i pullman erano già andati. E alle 8:30 del mattino il borgo era «morto», detto con affetto.
 
 ---
 
@@ -50,13 +50,13 @@ L’Atlantico è a soli dieci chilometri. Al mattino può esserci nebbia e la se
 
 ## Festival: venire apposta o evitarli
 
-**Festival del Cioccolato (marzo).** Sculture, chef e assaggi accanto al castello, da venerdì a domenica. Nel 2026 è durato dal 6 al 22 marzo. A dicembre il sito ufficiale non dava ancora le date del 2027. Vai di venerdì: una domenica le attese andavano da 40 minuti a due ore.
+**Festival del Cioccolato (marzo).** Sculture, chef e assaggi accanto al castello, da venerdì a domenica. Nel 2026 è durato dal 6 al 22 marzo. A dicembre il sito ufficiale non dava ancora le date del 2027. Meglio di venerdì: la domenica le code sono le più lunghe.
 
 **Mercato Medievale (15–25 luglio 2027).** Cavalieri, giostre, taverne e costumi. Nel 2026 sono arrivate oltre 150.000 persone. Nei feriali apriva nel tardo pomeriggio e nel weekend in tarda mattinata, quindi un martedì mattina il borgo era ancora abbastanza normale. Una famiglia venuta in abiti di tutti i giorni si è pentita di non essersi travestita.
 
 **FÓLIO (7–17 ottobre 2027).** Il festival letterario: lettori, scrittori e concerti, con meno spintoni.
 
-**Vila Natal (27 novembre 2026 – 3 gennaio 2027).** Un villaggio di Natale per bambini accanto al castello, con biglietti a fascia oraria. Nei weekend i biglietti finiscono e i parcheggi si riempiono.
+**Vila Natal (27 novembre 2026 – 3 gennaio 2027).** Un villaggio di Natale per bambini accanto al castello, con biglietti a fascia oraria. Il 24 e il 31 dicembre chiude alle 17:00, il 25 dicembre e il 1° gennaio non apre. Nei fine settimana i biglietti vanno esauriti e i parcheggi si riempiono. Arrivi da Lisbona durante le feste? L’autobus diretto non circola il 25 e il 26 dicembre né il 1° gennaio: guarda gli [autobus nei giorni di festa](/how-to-get-to-obidos-from-lisbon/).
 
 I prezzi sono nella pagina sui [biglietti per castello ed eventi](/obidos-castle-walls-tickets/).
 
@@ -64,7 +64,7 @@ I prezzi sono nella pagina sui [biglietti per castello ed eventi](/obidos-castle
 
 ## Quale giorno della settimana?
 
-**Da martedì a giovedì** è il meglio. I musei sono aperti e non ci sono festival.
+**Da martedì a giovedì** sono i giorni migliori. Il museo è aperto e il Festival del Cioccolato va solo da venerdì a domenica.
 
 **Il lunedì** va bene se non ti serve il museo. Vuoto non sarà: il lunedì dopo il Festival del Cioccolato un visitatore ha trovato ancora gruppi da vari continenti.
 
@@ -125,7 +125,7 @@ Dal 15 al 25 luglio.
 A marzo. A dicembre 2026 il sito ufficiale non aveva ancora pubblicato le date.
 
 **Óbidos è aperta il lunedì?**
-Borgo, mura e chiese sì. I musei sono chiusi.
+Borgo, mura e chiese sì. Il Museo Municipale è chiuso.
 
 ---
 

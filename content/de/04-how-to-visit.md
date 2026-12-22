@@ -11,7 +11,7 @@ h1: "Óbidos besuchen: Reihenfolge, Uhrzeiten und Wartezeiten"
 
 Fast alle machen dasselbe. Sie kommen durch die Porta da Vila, bleiben auf den ersten zehn Metern für ein Kachelfoto stehen und ziehen gemeinsam die Rua Direita hinauf. Zwischen 11:00 und 14:00 Uhr gehört diese Straße den Gruppen.
 
-Die gute Nachricht: Die Menge bleibt dort. In der ersten Seitengasse hören Sie Ihre eigenen Schritte. Unser [Audio-Rundgang](#audio) nutzt diese Gassen mit Absicht, und Sie starten ihn, wenn die Stadt Ihnen gehört.
+Die gute Nachricht: Die Menge bleibt dort. In der ersten Seitengasse hören Sie Ihre eigenen Schritte. Unser [Audio-Rundgang](#audio) führt Sie auch durch diese Gassen, und Sie starten ihn, wenn die Stadt Ihnen gehört.
 
 ---
 
@@ -20,8 +20,8 @@ Die gute Nachricht: Die Menge bleibt dort. In der ersten Seitengasse hören Sie 
 | Sie haben | Das machen Sie | Das lassen Sie weg |
 |---|---|---|
 | **1 Stunde** | Tor, Gassen links, Santa Maria, zurück über die Rua Direita | Mauer, Museum |
-| **2 Stunden** | Dazu Buchhandlung São Tiago und die Mauer an der Burg | Die ganze Runde |
-| **3–4 Stunden** | Dazu Museum, ganze Mauer und Mittagessen | Nichts Wichtiges |
+| **2 Stunden** | Dazu Buchhandlung São Tiago und die Mauer an der Burg | Museum, ganze Runde |
+| **3–4 Stunden** | Dazu Museum, ein längeres Stück Mauer und Mittagessen | Die ganze Runde, außer Sie haben eine Stunde übrig |
 | **Einen Abend und einen Morgen** | Alles, zweimal, bei gutem Licht | Die Mittagsstunden |
 
 ---
@@ -32,7 +32,7 @@ Die gute Nachricht: Die Menge bleibt dort. In der ersten Seitengasse hören Sie 
 
 **10:00 Uhr. Das Tor.** Sehen Sie sich die Kacheln an und gehen Sie zügig weiter. Hier kommen Sie später wieder vorbei.
 
-**10:15 Uhr. Santa Maria und Museum.** Beide sind offen und noch ruhig. Für das winzige Museum genügt eine halbe Stunde.
+**10:15 Uhr. Santa Maria und Museum.** Dienstag bis Sonntag sind beide offen und noch ruhig. Für das winzige Museum genügt eine halbe Stunde. **Montags** ist es geschlossen: Bleiben Sie dann länger in Santa Maria und gehen Sie zum Osttor hinunter, der Porta do Vale.
 
 **11:00 Uhr. Die Oberstadt.** São Tiago, Burg, Aussicht. Die meisten Gruppen sind noch unten.
 
@@ -40,9 +40,9 @@ Die gute Nachricht: Die Menge bleibt dort. In der ersten Seitengasse hören Sie 
 
 **12:45 Uhr. Mittagessen in einer Seitengasse.** Die Lokale an der Hauptstraße füllen sich zuerst.
 
-**14:00 Uhr. Rua Direita, Ginja, Läden.** Jetzt hat alles offen, und Sie gehen, wann Sie möchten.
+**14:00 Uhr. Rua Direita, Ginja, Läden.** Jetzt sind alle Läden offen, und Sie gehen, wann Sie möchten.
 
-Kommen Sie nachmittags, drehen Sie es um: erst oben schauen, dann die Hauptstraße und zum Schluss die Mauer im besten Licht. Steigen Sie vor der Dunkelheit wieder ab.
+Kommen Sie nachmittags, beginnen Sie in der Oberstadt und gehen Sie im letzten guten Licht ein Stück Mauer an der Burg. Steigen Sie vor der Dunkelheit wieder ab und lassen Sie den Tag auf der Rua Direita ausklingen.
 
 ---
 
@@ -51,9 +51,9 @@ Kommen Sie nachmittags, drehen Sie es um: erst oben schauen, dann die Hauptstra�
 Am Eingang steht niemand an. Gewartet wird woanders:
 
 - **Auf der Mauertreppe an der Porta da Vila.** Wer hinaufgeht, trifft auf die, die herunterkommen. Nehmen Sie den Aufgang an der Burg.
-- **An den Ginja-Fenstern der Rua Direita** um die Mittagszeit. Das nächste schenkt dasselbe aus, und niemand steht davor.
-- **Beim Mittagessen zwischen 13:00 und 14:00 Uhr.** Eine Familie wartete abends anderthalb Stunden auf ihr Essen. Portugiesische Küchen hetzen nicht, also bestellen Sie nichts 40 Minuten vor Abfahrt Ihres Busses.
-- **Bei den Festen.** Vom Sonntag des Schokoladenfestivals berichteten Besucher von 40 Minuten bis zwei Stunden je Station.
+- **An den Ginja-Ständen der Rua Direita** um die Mittagszeit. Der nächste schenkt dasselbe aus, und niemand steht davor.
+- **Beim Mittagessen zwischen 13:00 und 14:00 Uhr.** Eine Familie wartete abends anderthalb Stunden auf ihr Essen. Bestellen Sie also nichts mehr 40 Minuten vor Abfahrt Ihres Busses.
+- **Bei den Festen,** vor allem sonntags. Termine, Preise und Erfahrungen stehen unter [Tickets für die Feste](/obidos-castle-walls-tickets/).
 - **Am Bus zurück,** an Sommerwochenenden und Festtagen. Seien Sie früh an der Haltestelle.
 
 ---
@@ -120,7 +120,7 @@ Mittags ja. Vor 10:00 Uhr und abends ist es ein stiller Ort auf einem Hügel.
 Ja, bis auf die Mauer, denn innen fehlt das Geländer.
 
 **Darf man mit dem Auto hinein?**
-Nein, nur Anwohner und Lieferanten. Geparkt wird draußen. Wenn Sie innen übernachten, fragen Sie Ihre Unterkunft, wie das Gepäck hineinkommt.
+Normalerweise nicht. Die Zufahrt ist beschränkt und braucht eine Genehmigung, geparkt wird also draußen. Manche Unterkünfte können sie besorgen: Wenn Sie innen übernachten, fragen Sie, ob Sie mit dem Gepäck vorfahren dürfen.
 
 ---
 
