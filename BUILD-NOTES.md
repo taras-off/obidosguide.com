@@ -48,3 +48,7 @@ Rebuild: `pip install markdown pillow && python3 build.py && python3 tools/qa.py
 - Oeste line: replacement bus Mira Sintra-Meleças - Torres Vedras takes no wheelchairs, bicycles or scooters (cp.pt, 10 Dec 2026).
 - App rating 4.6 is the owner's figure; the US App Store showed 4.7 (89 ratings) according to the audit.
 - The guide ends with stop 24 (castle) and 25 (Urraca), not at the market ground (23).
+
+## New articles
+- `editorial/topic-queue.md` is the content plan. A scheduled task publishes the next topic on the 5th and 20th of each month from 5 January 2027.
+- Existing slugs of the first eight pages never change; the home page must keep 12 H2 before the FAQ.
