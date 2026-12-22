@@ -93,7 +93,7 @@ Die Strecke wird modernisiert. Laut Angaben vom November 2026 fahren zwischen To
 
 Sie fahren von Lissabon nach Porto? Óbidos ist der bequemste Halt: nah an der Autobahn und ohne Eintritt.
 
-Für die anderen Städte unterwegs haben wir ebenfalls Audio-Rundgänge: [Lissabon](https://touringbee.com/de/product/stadtrundfahrt-durch-lissabon/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell), [Coimbra](https://touringbee.com/de/product/stadtrundfahrt-durch-coimbra/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell) und [Porto](https://touringbee.com/de/product/stadtrundfahrt-porto/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell).
+Für die anderen Städte unterwegs haben wir ebenfalls Audio-Rundgänge: [Lissabon](#audio-lisbon), [Coimbra](#audio-coimbra) und [Porto](#audio-porto).
 
 ---
 

@@ -93,7 +93,7 @@ The line is being modernised. According to information published in November 202
 
 Driving between Lisbon and Porto? Óbidos is the easiest stop on the way: close to the motorway and free to enter.
 
-We have the same kind of audio walk for each end of the trip and one in between: [Lisbon](https://touringbee.com/product/sightseeing-tour-in-lisbon/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell), [Coimbra](https://touringbee.com/product/coimbra-city-tour/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell) and [Porto](https://touringbee.com/product/porto-city-tour/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell).
+We have the same kind of audio walk for each end of the trip and one in between: [Lisbon](#audio-lisbon), [Coimbra](#audio-coimbra) and [Porto](#audio-porto).
 
 ---
 

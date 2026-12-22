@@ -93,7 +93,7 @@ La línea está en obras. Según información de noviembre de 2026, vuelve a hab
 
 ¿Vas en coche de Lisboa a Oporto? Óbidos es la parada más cómoda: cerca de la autopista y sin entrada.
 
-Tenemos paseos con audioguía iguales a este para el resto del viaje: [Lisboa](https://touringbee.com/es/product/visita-a-la-ciudad-de-lisboa/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell), [Coímbra](https://touringbee.com/es/product/visita-a-la-ciudad-de-coimbra/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell) y [Oporto](https://touringbee.com/es/product/visita-a-la-ciudad-de-oporto/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell).
+Tenemos paseos con audioguía iguales a este para el resto del viaje: [Lisboa](#audio-lisbon), [Coímbra](#audio-coimbra) y [Oporto](#audio-porto).
 
 ---
 

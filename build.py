@@ -7,6 +7,7 @@ Output:   public/                     (Cloudflare build output directory)
 
 Rebuild:  python3 build.py            (pip install markdown pillow)
 
+[text](#audio-lisbon|coimbra|porto|belem) -> the same window for another guide (see TOURS)
 [text](#audio) in Markdown -> opener of the Bokun checkout for the Obidos audio walk
 (obidost1, experience 1050678) through this site's own booking channel.
 """
@@ -60,11 +61,8 @@ _GYG = 'https://www.getyourguide.com/{loc}/?partner_id=0M4BUCG&amp;utm_medium=tr
 PARTNERS = [   # (label, url, image): strings are in ui.py
  ('GetYourGuide', _GYG.format(loc='obidos-l675'), 'aerial-800.webp'),
  ('Booking.com', 'https://www.booking.com/searchresults.html?ss=%C3%93bidos%2C+Portugal&amp;aid=1437498&amp;label=obidosguide', 'albarra-tower-800.webp')]
-TOURS = {      # other TouringBee guides in Portugal: product pages from the touringbee.com catalogue, 22 Dec 2026
- 'lisbon': {'en': 'https://touringbee.com/product/sightseeing-tour-in-lisbon/', 'es': 'https://touringbee.com/es/product/visita-a-la-ciudad-de-lisboa/', 'de': 'https://touringbee.com/de/product/stadtrundfahrt-durch-lissabon/', 'it': 'https://touringbee.com/product/tour-della-citta-di-lisbona/'},
- 'belem': {'en': 'https://touringbee.com/product/tour-in-belem-district/', 'es': 'https://touringbee.com/es/product/recorrido-por-el-barrio-de-belem/', 'de': 'https://touringbee.com/de/product/rundgang-durch-den-stadtteil-belem/', 'it': 'https://touringbee.com/product/tour-nel-quartiere-di-belem/'},
- 'coimbra': {'en': 'https://touringbee.com/product/coimbra-city-tour/', 'es': 'https://touringbee.com/es/product/visita-a-la-ciudad-de-coimbra/', 'de': 'https://touringbee.com/de/product/stadtrundfahrt-durch-coimbra/', 'it': 'https://touringbee.com/product/tour-della-citta-di-coimbra/'},
- 'porto': {'en': 'https://touringbee.com/product/porto-city-tour/', 'es': 'https://touringbee.com/es/product/visita-a-la-ciudad-de-oporto/', 'de': 'https://touringbee.com/de/product/stadtrundfahrt-porto/', 'it': 'https://touringbee.com/product/tour-della-citta-di-porto/'}}
+TOURS = {'lisbon': '907069', 'coimbra': '979539', 'porto': '989418', 'belem': '889533'}   # other TouringBee guides in Portugal: Bokun experience ids
+                                     # (lisbont2, coimbrat1, portot1, lisbont1). They open in the same checkout window, not on touringbee.com
 def SIBLING(l): return 'https://sangimignanoguide.com/' + ('' if l == 'en' else l + '/')
 
 
@@ -125,6 +123,7 @@ def transform(body_md, lang, slug):
     def cta(m):
         txt = m.group(1)
         return f'<p class="ctawrap">{bokun(lang, "btn bokunButton", txt)}</p>'
+    h = re.sub(r'<a href="#audio-(\w+)">(.*?)</a>', lambda m: bokun(lang, 'bokunButton', m.group(2), product=TOURS[m.group(1)]), h)
     h = re.sub(r'<p><a href="#audio">(.*?)</a></p>', cta, h)
     h = re.sub(r'<a href="#audio">(.*?)</a>',
                lambda m: bokun(lang, 'bokunButton inlinebuy', m.group(1)).replace('<a ', '<a target="_blank" rel="noopener" ', 1), h)
@@ -320,8 +319,7 @@ def jsonld(lang, slug, title, desc, h1, faq, crumbs, is_pillar):
 def tour_cards(lang, keys):
     """Cards of our other audio walks in Portugal (Lisbon, Coimbra, Porto and Belém)."""
     t = T[lang]
-    def _tail(u): return u + '?wpam_id=40&amp;utm_source=obidosguide&amp;utm_medium=referral&amp;utm_campaign=crosssell'
-    return ''.join(f'<div class="tour"><div class="t-body"><div class="plabel">TouringBee</div><h3>{t["mt"][k][0]}</h3><p>{t["mt"][k][1]}</p><div class="meta">{t["mt_meta"]}</div><a class="btn outline" href="{_tail(TOURS[k][lang])}" target="_blank" rel="noopener">{t["mt_btn"]}</a></div></div>' for k in keys)
+    return ''.join(f'<div class="tour"><div class="t-body"><div class="plabel">TouringBee</div><h3>{t["mt"][k][0]}</h3><p>{t["mt"][k][1]}</p><div class="meta">{t["mt_meta"]}</div>{bokun(lang, "btn outline bokunButton", t["mt_btn"], product=TOURS[k])}</div></div>' for k in keys)
 
 def landing(lang, bodyhtml, toc):
     t = T[lang]

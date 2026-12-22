@@ -8,6 +8,7 @@ Rebuild: `pip install markdown pillow && python3 build.py && python3 tools/qa.py
 | Bókun booking channel | obidosguide.com, id 466121, UUID 600a6214-de5c-4d67-97dd-06cfbd2dc56a |
 | Languages | EN (root), ES, DE, IT: the only languages of the guide |
 | Cross-sell | Lisbon, Coimbra, Porto on every page; Belém and sangimignanoguide.com on the home page |
+| Other guides | open the same Bókun window: Lisbon 907069, Coimbra 979539, Porto 989418, Belém 889533 (never a touringbee.com product link) |
 | Partners | GetYourGuide l675 (partner 0M4BUCG), Booking (aid 1437498) |
 | Cloudflare | build output directory `public`, no build command needed |
 

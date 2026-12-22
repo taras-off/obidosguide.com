@@ -93,7 +93,7 @@ La linea è in ammodernamento. Secondo notizie di novembre 2026, tra Torres Vedr
 
 Vai in auto da Lisbona a Porto? Óbidos è la sosta più comoda: vicina all’autostrada e senza biglietto.
 
-Per le altre tappe del viaggio abbiamo passeggiate audio come questa: [Lisbona](https://touringbee.com/product/tour-della-citta-di-lisbona/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell), [Coimbra](https://touringbee.com/product/tour-della-citta-di-coimbra/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell) e [Porto](https://touringbee.com/product/tour-della-citta-di-porto/?wpam_id=40&utm_source=obidosguide&utm_medium=referral&utm_campaign=crosssell).
+Per le altre tappe del viaggio abbiamo passeggiate audio come questa: [Lisbona](#audio-lisbon), [Coimbra](#audio-coimbra) e [Porto](#audio-porto).
 
 ---
 

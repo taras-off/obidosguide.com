@@ -31,6 +31,8 @@ for f in pages:
         if not re.search(r'partner_id=|partner=touringbee|aid=1437498', a): errs.append(f'{u}: OTA link without affiliate tag: {a[:120]}')
     for a in re.findall(r'<a [^>]*class="[^"]*bokunButton[^"]*"[^>]*>', s):
         if 'data-src=' not in a: errs.append(f'{u}: bokun button without data-src')
+    if re.search(r'href="https://touringbee\.com/[^"]*product/', s): errs.append(f'{u}: guide linked to touringbee.com instead of the Bókun window')
+    if '#audio-' in body: errs.append(f'{u}: unresolved #audio- link')
     if 'bokunButton' not in s and 'privacy' not in u and 'disclosure' not in u and '404' not in u: errs.append(f'{u}: no Bókun button')
     for w in set(mixed.findall(re.sub(r'<[^>]+>', ' ', body))): errs.append(f'{u}: mixed alphabet word "{w}"')
     for img in re.findall(r'<img [^>]*>', s):
