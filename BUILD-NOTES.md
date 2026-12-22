@@ -11,9 +11,18 @@ Rebuild: `pip install markdown pillow && python3 build.py && python3 tools/qa.py
 | Partners | GetYourGuide l675 (partner 0M4BUCG), Booking (aid 1437498) |
 | Cloudflare | build output directory `public`, no build command needed |
 
+## Live since 22 Dec 2026
+- Cloudflare Worker `obidosguide-com` (static assets from ./public) auto-deploys on push to main.
+- Zone obidosguide.com, NS nile/opal.ns.cloudflare.com set at Namecheap. AI crawlers allowed.
+- The site is attached by the Worker route `obidosguide.com/*`, not by a custom domain: the two imported Namecheap
+  parking records (A 192.64.119.94, CNAME www) are still in DNS, proxied. They are only placeholders for the route
+  and the www redirect. Do not delete them without adding obidosguide.com as a Worker custom domain.
+- Redirect rule www -> root (301, query string kept); Always Use HTTPS on.
+- Checked live: 36 sitemap URLs return 200, 404 page works, Bokun modal opens on the first click (desktop, ES).
+
 ## Not done
-- Push to GitHub, Cloudflare project and domain, Zaraz / GA4, Search Console.
-- First-tap test of the Bókun modal on a phone and a real test order (needs the live domain).
+- Zaraz / GA4 with consent banner, Search Console.
+- First-tap test of the Bokun modal on a real phone and a real test order.
 
 ## Check again
 | When | What |
